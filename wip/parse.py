@@ -1,6 +1,6 @@
 """Builds corpus.d parts for Minas Gerais from the retrieved ALMG open-data records (no network).
 
-    python -X utf8 parse.py --today YYYY-MM-DD [--part-size 50]
+    python -X utf8 parse.py --today YYYY-MM-DD [--part-size 50] [--only lei|ldl|del|dec]
 
 Each norma's record (dadosabertos.almg.gov.br/api/v2/legislacao/mineira/<tipo>/<num>/<ano>) carries the text as
 enacted ("texto") and the consolidated text ("textoConsolidado"). An act ALMG shows no alteration for is given as
@@ -16,6 +16,10 @@ from br_lib import lines_of, units_of, dates_in, write_part, sha  # noqa: E402
 
 CACHE = HERE / '.cache'
 API = 'https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira'
+# Types numbered past 9,999 (and never given an Ato das Disposições Transitórias): Leis, Leis Delegadas, Decretos-Leis,
+# Decretos. Their parts: (type, part prefix, digits in the part number), oldest first, 50 acts each.
+WIDE = ('LEI', 'LDL', 'DEL', 'DEC')
+SERIES = [('LEI', '30-lei', 3), ('LDL', '32-ldl', 2), ('DEL', '34-del', 2), ('DEC', '40-dec', 4)]
 ALTER = re.compile(r'ALTERA|ACR[ÉE]SCIMO|REVOGA|SUPRESS|RENUMERA|NOVA REDA|INCONSTITUCIONAL|SUSPENS', re.I)
 NOTE_WORDS = re.compile(r'reda[çc][ãa]o|acrescentad|revogad|renumerad|declarad|suspens|inconstitucional|alterad|'
                         r'retificad|vigência|vigor|efeitos|suprimid|promulgad|derrubad|substitu', re.I)
@@ -99,11 +103,14 @@ def act_of(t, num, ano):
     pub = [d for d in dates_in(r.get('fonte') or '')]
     published = pub[0] if pub else None
     first = enacted if t in ('CON', 'ADT') else (published or enacted)
-    slug = {'CON': 'constituicao', 'ADT': 'adt-1989'}.get(t) or f'{t.lower()}-{ano}-{int(num):04d}'
+    slug = {'CON': 'constituicao', 'ADT': 'adt-1989'}.get(t) or (
+        f'{t.lower()}-{ano}-{int(num):05d}' if t in WIDE else f'{t.lower()}-{ano}-{int(num):04d}')
     law_key = 'constituicao-1989' if t in ('CON', 'ADT') else slug
     label = {'CON': 'Constituição do Estado de Minas Gerais',
              'ADT': 'Ato das Disposições Constitucionais Transitórias da Constituição do Estado de Minas Gerais',
-             'LCP': f'Lei Complementar nº {num}, de {ano}', 'LEI': f'Lei nº {num}, de {ano}'}.get(t, r.get('norma'))
+             'LCP': f'Lei Complementar nº {num}, de {ano}', 'LEI': f'Lei nº {num}, de {ano}',
+             'LDL': f'Lei Delegada nº {num}, de {ano}', 'DEL': f'Decreto-Lei nº {num}, de {ano}',
+             'DEC': f'Decreto nº {num}, de {ano}'}.get(t, r.get('norma'))
     ementa = re.sub(r'\s+', ' ', (r.get('ementa') or '')).strip()
     laws = {law_key: {'label': 'Constituição do Estado de Minas Gerais' if t == 'ADT' else label, 'title': ementa.capitalize() if ementa else label, 'kind': 'law', 'enacted': enacted,
                       'published': published, 'url': f'https://www.almg.gov.br/legislacao-mineira/{t}/{num}/{ano}/',
@@ -122,10 +129,10 @@ def act_of(t, num, ano):
         alter += dates_in(json.dumps(a, ensure_ascii=False))
     alter = sorted(d for d in alter if first and d > first)
     if not alter and orig.strip():
-        units, field, from_, first_law, note = units_of(text_lines(orig), adt=t != 'LEI'), 'texto', first, law_key, None
+        units, field, from_, first_law, note = units_of(text_lines(orig), adt=t not in WIDE), 'texto', first, law_key, None
     else:
         src = cons or orig
-        units, field, from_, first_law = units_of(text_lines(src), adt=t != 'LEI'), 'textoConsolidado' if cons else 'texto', \
+        units, field, from_, first_law = units_of(text_lines(src), adt=t not in WIDE), 'textoConsolidado' if cons else 'texto', \
             (alter[-1] if alter else first), None
         note = (f'Text in force as consolidated by ALMG; {label} was altered on {len(set(alter))} date(s) the record '
                 f'cites, the latest {alter[-1]}.' if alter else 'Text in force as consolidated by ALMG.')
@@ -133,7 +140,8 @@ def act_of(t, num, ano):
         return None, {}, 'no text'
     v = {'from': from_, 'source_url': url, 'sha256': sha(b), 'units': units}
     v['note'] = (note + ' ' if note else '') + f'From the "{field}" field of the ALMG record.'
-    act = {'slug': slug, 'short': {'CON': 'CE-MG', 'ADT': 'ADCT-MG', 'LEI': f'Lei {num}/{ano}'}.get(t) or f'LC {num}/{ano}', 'title': label + (f' ({ementa.capitalize()})' if ementa and len(ementa) < 160 else ''),
+    act = {'slug': slug, 'short': {'CON': 'CE-MG', 'ADT': 'ADCT-MG', 'LEI': f'Lei {num}/{ano}', 'LDL': f'Lei Delegada {num}/{ano}',
+                                   'DEL': f'Decreto-Lei {num}/{ano}', 'DEC': f'Decreto {num}/{ano}'}.get(t) or f'LC {num}/{ano}', 'title': label + (f' ({ementa.capitalize()})' if ementa and len(ementa) < 160 else ''),
            'url': f'https://www.almg.gov.br/legislacao-mineira/{t}/{num}/{ano}/', 'first_law': first_law,
            'earlier_laws': [] if first_law else [law_key], 'versions': [v]}
     if t in ('CON', 'ADT'):
@@ -154,7 +162,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today', required=True)
     ap.add_argument('--part-size', type=int, default=50)
+    ap.add_argument('--only', default='', help='lei, ldl, del or dec: only that series (no Constituição or LC parts)')
     a = ap.parse_args()
+    locs = []
+    for i in (1, 2, 3):
+        locs += re.findall(r'<loc>([^<]+)</loc>', gzip.decompress((CACHE / 'sitemap' / f'legislacao-mineira_{i}.xml.gz').read_bytes()).decode('utf-8'))
+    if not a.only:
+        constituicao_and_lc(a, locs)
+    series(a, locs)
+
+
+def constituicao_and_lc(a, locs):
     acts, laws = [], {}
     for t in ('CON', 'ADT'):
         act, l, why = act_of(t, '1989', '1989')
@@ -163,9 +181,6 @@ def main():
             acts.append(act); laws.update(l)
     if len(acts) == 2:
         print(part('10-constituicao', acts, laws, a.today))
-    locs = []
-    for i in (1, 2, 3):
-        locs += re.findall(r'<loc>([^<]+)</loc>', gzip.decompress((CACHE / 'sitemap' / f'legislacao-mineira_{i}.xml.gz').read_bytes()).decode('utf-8'))
     lcp = sorted({(int(m.group(1)), m.group(2)) for u in locs
                   for m in [re.match(r'https://www.almg.gov.br/legislacao-mineira/LCP/(\d+)/(\d{4})/$', u)] if m},
                  key=lambda x: (x[1], x[0]))
@@ -180,6 +195,36 @@ def main():
             if act:
                 acts.append(act); laws.update(l)
         print(part(f'20-lc-{i // a.part_size + 1:02d}', acts, laws, a.today), why)
+
+
+def series(a, locs):
+    for t, prefix, width in SERIES:
+        if a.only and a.only != t.lower():
+            continue
+        # The list is the sitemap retrieved with the first fetch (.cache/sitemap), kept as it was, so a part's acts
+        # never change; a published part is never rewritten (a later --today would change its bytes).
+        rows = sorted({(int(m.group(1)), m.group(2)) for u in locs
+                       for m in [re.match(rf'https://www.almg.gov.br/legislacao-mineira/{t}/(\d+)/(\d{{4}})/$', u)] if m},
+                      key=lambda x: (x[1], x[0]))
+        done = 0
+        for i in range(0, len(rows), a.part_size):
+            name = f'{prefix}-{i // a.part_size + 1:0{width}d}'
+            chunk = rows[i:i + a.part_size]
+            if (HERE / 'corpus.d' / f'{name}.PUBLISH').exists():
+                done += 1
+                continue
+            if any(raw(f'{API}/{t}/{n}/{y}?formato=json') is None for n, y in chunk):
+                continue
+            acts, laws, why = [], {}, {}
+            for n, y in chunk:
+                act, l, w = act_of(t, str(n), y)
+                why[w] = why.get(w, 0) + 1
+                if act:
+                    acts.append(act); laws.update(l)
+            if acts:
+                part(name, acts, laws, a.today)
+            done += 1
+        print(t, done, 'parts complete of', -(-len(rows) // a.part_size))
 
 
 if __name__ == '__main__':
