@@ -1,0 +1,964 @@
+{
+ "corrects": "20-lc-04.json",
+ "country": {
+  "code": "BR-MG",
+  "name": "Minas Gerais",
+  "slug": "brazil-minas-gerais",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de Minas Gerais (ALMG)",
+   "email": "almg@almg.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. Minas Gerais laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Minas Gerais Diário do Executivo (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de Minas Gerais (ALMG), Legislação Mineira, dadosabertos.almg.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial is authoritative."
+ },
+ "laws": {
+  "lcp-2021-0160": {
+   "label": "Lei Complementar nº 160, de 2021",
+   "title": "Dispõe sobre o pagamento de diárias no âmbito do estado",
+   "kind": "law",
+   "enacted": "2021-08-04",
+   "published": "2021-08-05",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/160/2021/",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lcp-2021-0165": {
+   "label": "Lei Complementar nº 165, de 2021",
+   "title": "Estabelece regras gerais para a concessão de licença-paternidade aos servidores públicos e aos militares do estado.",
+   "kind": "law",
+   "enacted": "2021-09-17",
+   "published": "2021-09-18",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/165/2021/",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lcp-2022-0167": {
+   "label": "Lei Complementar nº 167, de 2022",
+   "title": "Institui a procuradoria jurídica do tribunal de contas do estado e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-06-30",
+   "published": "2022-07-01",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/167/2022/",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lcp-2023-0171": {
+   "label": "Lei Complementar nº 171, de 2023",
+   "title": "Dispõe sobre a transposição e a transferência dos saldos constantes dos fundos de saúde dos municípios, provenientes de repasses da secretaria de estado de saúde, e de saldos financeiros resultantes de parcerias e convênios firmados com o estado, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-05-09",
+   "published": "2023-05-10",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/171/2023/",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lcp-2023-0172": {
+   "label": "Lei Complementar nº 172, de 2023",
+   "title": "Altera a lei complementar nº 171, de 9 de maio de 2023, que dispõe sobre a transposição e a transferência dos saldos constantes dos fundos de saúde dos municípios, provenientes de repasses da secretaria de estado de saúde, e de saldos financeiros resultantes de parcerias e convênios firmados com o estado, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-12-27",
+   "published": "2023-12-28",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/172/2023/",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lcp-2025-0180": {
+   "label": "Lei Complementar nº 180, de 2025",
+   "title": "Institui o regime de previdência complementar para parlamentares da assembleia legislativa do estado de minas gerais.",
+   "kind": "law",
+   "enacted": "2025-01-14",
+   "published": "2025-01-15",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/180/2025/",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lcp-2024-0175": {
+   "label": "Lei Complementar nº 175, de 2024",
+   "title": "Altera a lei complementar nº 171, de 9 de maio de 2023, que dispõe sobre a transposição e a transferência dos saldos constantes dos fundos de saúde dos municípios, provenientes de repasses da secretaria de estado de saúde, e de saldos financeiros resultantes de parcerias e convênios firmados com o estado, e dá outras providências, a lei nº 13.317, de 24 de setembro de 1999, que contém o código de saúde do estado de minas gerais, e a lei nº 15.474, de 28 de janeiro de 2005, que altera a lei nº 13.317, de 24 de setembro de 1999, que contém o código de saúde do estado de minas gerais, cria gratificação de função, institui prêmio de produtividade e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-06-14",
+   "published": "2024-06-15",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/175/2024/",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lcp-2021-0160",
+   "short": "LC 160/2021",
+   "title": "Lei Complementar nº 160, de 2021 (Dispõe sobre o pagamento de diárias no âmbito do estado)",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/160/2021/",
+   "first_law": "lcp-2021-0160",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-05",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/160/2021?formato=json",
+     "sha256": "4d60a9416897267eb47aefb8c863ebf62e248d5bc22509d8c6e3db4728a7e8ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Dispõe sobre o pagamento de diárias no âmbito do Estado.\nO GOVERNADOR DO ESTADO DE MINAS GERAIS,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O pagamento das diárias devidas a servidores públicos estaduais civis e militares será feito exclusivamente conforme a ordem de apresentação do respectivo requerimento de pagamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Os Poderes Executivo, Legislativo e Judiciário, o Ministério Público, a Defensoria Pública e o Tribunal de Contas do Estado divulgarão trimestralmente o valor pago a título de diárias aos servidores a que se refere o art. 1º e seus respectivos nomes, conforme o disposto na Lei Federal nº 12.527, de 18 de novembro de 2011.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 4 de agosto de 2021; 233º da Inconfidência Mineira e 200º da Independência do Brasil.\nROMEU ZEMA NETO\n"
+      }
+     },
+     "note": "As enacted, from the ALMG original texto field. In-force basis: publication in Minas Gerais Diário do Executivo on 2021-08-05; the act expressly enters into force on publication.",
+     "in_force_basis": "ALMG official publication record: Minas Gerais Diário do Executivo, 2021-08-05; LC 160/2021, article 3, expressly enters into force on publication."
+    },
+    {
+     "from": "2021-09-18",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/160/2021?formato=json",
+     "sha256": "a6c993042f12aa44bcf8ad69cedda13b12cd6d17d81577f5abf58ead413dc244",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Dispõe sobre o pagamento de diárias no âmbito do Estado.\nO GOVERNADOR DO ESTADO DE MINAS GERAIS,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O pagamento das diárias devidas a servidores públicos estaduais civis e militares será feito exclusivamente conforme a ordem de apresentação do respectivo requerimento de pagamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - (Revogado pelo art. 5º da Lei Complementar nº 165, de 17/9/2021.)\nDispositivo revogado:\n\"Art. 2º - Os Poderes Executivo, Legislativo e Judiciário, o Ministério Público, a Defensoria Pública e o Tribunal de Contas do Estado divulgarão trimestralmente o valor pago a título de diárias aos servidores a que se refere o art. 1º e seus respectivos nomes, conforme o disposto na Lei Federal nº 12.527, de 18 de novembro de 2011.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 4 de agosto de 2021; 233º da Inconfidência Mineira e 200º da Independência do Brasil.\nROMEU ZEMA NETO\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALMG; Lei Complementar nº 160, de 2021 was altered on 1 date(s) the record cites, the latest 2021-09-18. From the \"textoConsolidado\" field of the ALMG record.",
+     "in_force_basis": "LC 165/2021 article 5 repeals article 2 of LC 160/2021; article 6 commences on publication. ALMG records publication in Minas Gerais Diário do Executivo on 2021-09-18."
+    }
+   ]
+  },
+  {
+   "slug": "lcp-2021-0165",
+   "short": "LC 165/2021",
+   "title": "Lei Complementar nº 165, de 2021 (Estabelece regras gerais para a concessão de licença-paternidade aos servidores públicos e aos militares do estado.)",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/165/2021/",
+   "first_law": "lcp-2021-0165",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-18",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/165/2021?formato=json",
+     "sha256": "7783951a4f404a28855fbb80eb30613eb9ec4e36f232b0c45a581936e858b84c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Estabelece regras gerais para a concessão de licença-paternidade aos servidores públicos e aos militares do Estado.\nO GOVERNADOR DO ESTADO DE MINAS GERAIS,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - A licença-paternidade, assegurada aos servidores públicos e aos militares do Estado, respectivamente, nos termos do art. 31 e do § 11 do art. 39 da Constituição do Estado, e nos termos do § 1º do art. 10 do Ato das Disposições Constitucionais Transitórias da Constituição da República, terá seu prazo e condições para fruição regulamentados pelo Poder Executivo.\nParágrafo único - O novo prazo a ser fixado nos termos do caput deste artigo será definido com observância da diretriz estabelecida no inciso II do caput do art. 1º da Lei Federal nº 11.770, de 9 de setembro de 2008.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Aplica-se o disposto nesta lei complementar à adoção de criança, assim considerada a pessoa com até doze anos incompletos, conforme dispõe o art. 2º da Lei Federal nº 8.069, de 13 de julho de 1990.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Poderá ser concedida a licença a que se refere esta lei complementar na hipótese de obtenção de guarda judicial de criança, nos termos do regulamento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A lei poderá dispor sobre a adoção de prazo diferenciado para a fruição da licença-paternidade em caso de falecimento da genitora em decorrência de complicações no parto ou em caso de invalidez permanente ou temporária da genitora ocorrida durante o período de licença-maternidade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Fica revogado o art. 2º da Lei Complementar nº 160, de 4 de agosto de 2021.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 17 de setembro de 2021; 233º da Inconfidência Mineira e 200º da Independência do Brasil.\nROMEU ZEMA NETO\n"
+      }
+     },
+     "note": "As enacted, from the ALMG original texto field. In-force basis: publication in Minas Gerais Diário do Executivo on 2021-09-18; the act expressly enters into force on publication.",
+     "in_force_basis": "ALMG official publication record: Minas Gerais Diário do Executivo, 2021-09-18; LC 165/2021, article 6, expressly enters into force on publication."
+    },
+    {
+     "from": "2025-05-09",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/165/2021?formato=json",
+     "sha256": "b4af44ab345eb646d60f6cffbbae19605989c5cc9e5734ff37ea6a6c3a3187c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Estabelece regras gerais para a concessão de licença-paternidade aos servidores públicos e aos militares do Estado.\nO GOVERNADOR DO ESTADO DE MINAS GERAIS,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - A licença-paternidade, assegurada aos servidores públicos e aos militares do Estado, respectivamente, nos termos do art. 31 e do § 11 do art. 39 da Constituição do Estado, e nos termos do § 1º do art. 10 do Ato das Disposições Constitucionais Transitórias da Constituição da República, terá seu prazo e condições para fruição regulamentados pelo Poder Executivo.\nParágrafo único - O novo prazo a ser fixado nos termos do caput deste artigo será definido com observância da diretriz estabelecida no inciso II do caput do art. 1º da Lei Federal nº 11.770, de 9 de setembro de 2008.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Aplica-se o disposto nesta lei complementar à adoção de criança, assim considerada a pessoa com até doze anos incompletos, conforme dispõe o art. 2º da Lei Federal nº 8.069, de 13 de julho de 1990.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Poderá ser concedida a licença a que se refere esta lei complementar na hipótese de obtenção de guarda judicial de criança, nos termos do regulamento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A lei poderá dispor sobre a adoção de prazo diferenciado para a fruição da licença-paternidade em caso de falecimento da genitora em decorrência de complicações no parto ou em caso de invalidez permanente ou temporária da genitora ocorrida durante o período de licença-maternidade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Fica revogado o art. 2º da Lei Complementar nº 160, de 4 de agosto de 2021.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 17 de setembro de 2021; 233º da Inconfidência Mineira e 200º da Independência do Brasil.\nROMEU ZEMA NETO\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALMG; Lei Complementar nº 165, de 2021 was altered on 1 date(s) the record cites, the latest 2025-05-09. From the \"textoConsolidado\" field of the ALMG record.",
+     "in_force_basis": "Historical ALMG consolidation date retained: 2025-05-09, expressly described in its ADI 7532 annotation as trânsito em julgado. The unchanged wording is retained; this date is not asserted as an independently verified beginning of all judicial effects."
+    }
+   ]
+  },
+  {
+   "slug": "lcp-2022-0167",
+   "short": "LC 167/2022",
+   "title": "Lei Complementar nº 167, de 2022 (Institui a procuradoria jurídica do tribunal de contas do estado e dá outras providências.)",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/167/2022/",
+   "first_law": "lcp-2022-0167",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-01",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/167/2022?formato=json",
+     "sha256": "2e7ba6ff6d135c60722d80a75158029a2b06901fae5595c58cfe92dbf10df9c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Institui a Procuradoria Jurídica do Tribunal de Contas do Estado e dá outras providências.\nO GOVERNADOR DO ESTADO DE MINAS GERAIS,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituída a Procuradoria Jurídica do Tribunal de Contas do Estado, integrada por oito Procuradores, administrativamente subordinada à Presidência, competindo-lhe a representação judicial do órgão quando litigar em nome próprio e em defesa de suas prerrogativas constitucionais, assim como as atividades de consultoria e assessoramento jurídicos do Tribunal de Contas em matérias ligadas a seus objetivos finalísticos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A Procuradoria Jurídica do Tribunal de Contas tem a seguinte estrutura organizacional:\nI - Procuradoria-Geral;\nII - Subprocuradoria-Geral;\nIII - Consultoria-Geral.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Compete à Procuradoria Jurídica do Tribunal de Contas:\nI - representar judicialmente o Tribunal de Contas, adotando as medidas cabíveis para a preservação de seus interesses institucionais, de suas prerrogativas e de sua autonomia e independência constitucional, em face dos demais Poderes, órgãos e entidades;\nII - receber citações, intimações e notificações relativas a processos judiciais ou administrativos endereçadas ao Presidente ou nas quais o Tribunal seja parte ou interessado;\nIII - auxiliar a Advocacia-Geral do Estado nos processos ou ações de interesse do Tribunal e fornecer informações e documentos relativos a processos ou procedimentos que possam resultar na responsabilização de agentes causadores de danos ao Estado ou a município mineiro;\nIV - acompanhar a legislação e as decisões proferidas pelo Poder Judiciário que contemplem matérias de interesse do Tribunal;\nV - exercer as funções de consultoria e assessoria jurídicas da Presidência e, nos termos de ato normativo próprio, dos demais órgãos do Tribunal;\nVI - prestar informações nos mandados de segurança impetrados contra decisões do Tribunal ou contra atos praticados por seu Presidente ou por qualquer de seus membros;\nVII - manifestar-se, quando demandado, nos projetos de ato normativo do Tribunal, quanto à padronização, à adequação à técnica legislativa e à conformidade com o ordenamento jurídico;\nVIII - opinar, previamente, quanto ao cumprimento de decisões judiciais e aos pedidos administrativos de extensão de julgados;\nIX - desempenhar outras atribuições jurídicas, conforme definido em ato normativo próprio.\n§ 1º - Não compete à Procuradoria Jurídica do Tribunal de Contas opinar sobre a nomeação de Conselheiros do Tribunal de Contas.\n§ 2º - É vedado a qualquer órgão do Tribunal de Contas dispor sobre condições e procedimentos para a escolha, a nomeação e a posse de Conselheiros do Tribunal de Contas, devendo ser observados exclusivamente os requisitos previstos na Constituição do Estado e na Constituição da República.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - São atribuições do Procurador-Geral:\nI - chefiar a Procuradoria Jurídica;\nII - superintender e coordenar as atividades da Procuradoria Jurídica e orientar sua atuação;\nIII - opinar na abertura de processo de sindicância e indicar a instauração de processo administrativo disciplinar relativo a membro da Procuradoria Jurídica;\nIV - requisitar aos órgãos da administração pública documentos, exames, diligências e esclarecimentos necessários ao desempenho das funções da Procuradoria Jurídica;\nV - avocar, motivadamente, processo ou matéria que esteja sob exame de qualquer servidor da Procuradoria Jurídica;\nVI - receber as citações iniciais ou comunicações referentes a quaisquer ações ou processos ajuizados contra o Tribunal de Contas ou nos quais deva intervir a Procuradoria Jurídica;\nVII - ajuizar as ações ou adotar as medidas que entender necessárias à defesa dos interesses do Tribunal;\nVIII - delegar a competência prevista no inciso VII.\n§ 1º - Poderão ser estabelecidas, em ato normativo próprio, outras atribuições privativas do Procurador-Geral.\n§ 2º - Salvo nos casos de medidas urgentes e acautelatórias, o exercício da competência prevista no inciso VII do caput depende de expressa autorização da Presidência.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - São atribuições do Subprocurador-Geral:\nI - auxiliar o Procurador-Geral no exercício das atribuições de superintender e coordenar as atividades da Procuradoria e de orientar sua atuação;\nII - na ausência ou impedimento do Procurador-Geral, receber as citações, intimações, notificações ou comunicações relativas a processos judiciais em que o Tribunal seja parte ou interessado;\nIII - substituir o Procurador-Geral em seus afastamentos, impedimentos ou suspeições;\nIV - exercer, por delegação do Procurador-Geral, as atribuições previstas no art. 4º;\nV - exercer outras atribuições previstas em ato normativo próprio.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - São atribuições do Consultor-Geral:\nI - superintender e coordenar as atividades da Consultoria-Geral e orientar sua atuação, em auxílio ao Procurador-Geral;\nII - exercer as funções de consultoria e assessoria jurídicas da Presidência e, nos termos de ato normativo próprio, das demais unidades do Tribunal;\nIII - manifestar-se, nos projetos de ato normativo do Tribunal, quanto à padronização, à adequação à técnica legislativa e à conformidade com o ordenamento jurídico;\nIV - exercer outras atribuições previstas em ato normativo próprio.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - A Procuradoria Jurídica será regulamentada em ato normativo do Tribunal de Contas, nos termos de sua lei orgânica.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Ficam criados os cargos de provimento em comissão de Procurador-Geral do Tribunal de Contas e de Subprocurador-Geral do Tribunal de Contas.\nParágrafo único - Em decorrência do disposto no caput, ficam acrescentadas, no Quadro de Cargos de Provimento em Comissão com denominação Específica do Tribunal de Contas do Estado, constante no item I.1 do Anexo I da Lei nº 19.572, de 10 de agosto de 2011, as linhas referentes aos cargos de provimento em comissão de Procurador-Geral e de Subprocurador-Geral, na forma do Anexo desta lei complementar.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - O cargo de provimento em comissão de Procurador-Geral é de recrutamento amplo e provido por livre nomeação pelo Presidente dentre brasileiros inscritos na Ordem dos Advogados do Brasil - OAB.\n§ 1º - O cargo de provimento em comissão de Subprocurador-Geral é de recrutamento limitado aos servidores da carreira de Procurador Jurídico.\n§ 2º - Até o preenchimento dos cargos de provimento efetivo de Procurador Jurídico por ocasião do concurso público, será permitida a nomeação de servidores efetivos de outras carreiras do Tribunal de Contas, bem como de recrutamento amplo, para o cargo em comissão a que se refere o § 1º.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - O servidor efetivo que for investido em cargo em comissão da Procuradoria Jurídica receberá o vencimento do cargo comissionado ou o valor de sua remuneração acrescido de 65% (sessenta e cinco por cento) do valor do vencimento do cargo comissionado, de acordo com sua opção no ato de posse.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - Ficam criados cinco cargos de provimento efetivo de Procurador Jurídico, cuja carreira será estabelecida em lei.\n§ 1º - Os Procuradores Jurídicos serão nomeados após aprovação em concurso público de provas ou de provas e títulos.\n§ 2º - São atribuições dos Procuradores Jurídicos as competências da Procuradoria Jurídica do Tribunal de Contas previstas no art. 3º desta lei complementar.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - Poderão ser lotados na Procuradoria Jurídica, como pessoal de apoio, servidores do Quadro dos Serviços Auxiliares do Tribunal de Contas.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - A perda de prazo em processo judicial ou o exercício negligente das atribuições dos cargos a que se refere esta lei complementar são motivos para a instauração de processo administrativo, na forma da lei.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - O caput do art. 6º da Lei Complementar nº 102, de 17 de janeiro de 2008, passa a vigorar com a seguinte redação:\n\"Art. 6º - Integram a estrutura organizacional do Tribunal a Auditoria, o Ministério Público junto ao Tribunal, o Tribunal Pleno, as Câmaras, a Presidência, a Vice-Presidência, a Corregedoria, a Ouvidoria, a Procuradoria Jurídica, a Escola de Contas e Capacitação Professor Pedro Aleixo e os Serviços Auxiliares.\".\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 - A defesa dos processos judiciais em tramitação na data de publicação desta lei complementar permanece sob responsabilidade da Advocacia-Geral do Estado, podendo a Procuradoria Jurídica do Tribunal de Contas assumir a defesa judicial, quando presente a conveniência administrativa.\nParágrafo único - Fica mantida a competência da Advocacia-Geral do Estado para a execução judicial de multa aplicada pelo Tribunal de Contas, no exercício de suas competências, bem como de débito imputado cujo ressarcimento deva ser feito aos cofres públicos estaduais.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16 - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 30 de junho de 2022; 234º da Inconfidência Mineira e 201º da Independência do Brasil.\nROMEU ZEMA NETO\nANEXO\n(a que se refere o parágrafo único do art. 8º da Lei Complementar nº 167, de 30 de junho de 2022)\n\"ANEXO I\n(a que se refere o art. 1º da Lei nº 19.572, de 10 de agosto de 2011)\nI - Quadro de Cargos de Provimento em Comissão de Direção, Chefia e Assessoramento da Secretaria do Tribunal de Contas\nI.1. - Cargos de Provimento em Comissão com denominação específica:\nCargo\nCódigo\nQuantitativo\nVencimento (em R$)\nProcurador-Geral\nPGTC\n1\n23.256,82\nSubprocurador-Geral\nSPTC\n2\n21.142,56\n(...)\n\".\n"
+      }
+     },
+     "note": "As enacted, from the ALMG original texto field. In-force basis: publication in Minas Gerais Diário do Executivo on 2022-07-01; the act expressly enters into force on publication.",
+     "in_force_basis": "ALMG official publication record: Minas Gerais Diário do Executivo, 2022-07-01; LC 167/2022, article 16, expressly enters into force on publication."
+    },
+    {
+     "from": "2025-10-15",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/167/2022?formato=json",
+     "sha256": "4684e794bb08441799840402aac844168e5c53235e3dd3cf4b528523605832c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Institui a Procuradoria Jurídica do Tribunal de Contas do Estado e dá outras providências.\nO GOVERNADOR DO ESTADO DE MINAS GERAIS,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituída a Procuradoria Jurídica do Tribunal de Contas do Estado, integrada por oito Procuradores, administrativamente subordinada à Presidência, competindo-lhe a representação judicial do órgão quando litigar em nome próprio e em defesa de suas prerrogativas constitucionais, assim como as atividades de consultoria e assessoramento jurídicos do Tribunal de Contas em matérias ligadas a seus objetivos finalísticos.\n(Artigo objeto de interpretação conforme à Constituição nos autos da ADI 7441. Modulados os efeitos da decisão, nos termos do acórdão publicado no Diário da Justiça Eletrônico em 7/10/2025. Trânsito em julgado em 15/10/2025).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A Procuradoria Jurídica do Tribunal de Contas tem a seguinte estrutura organizacional:\nI - Procuradoria-Geral;\nII - Subprocuradoria-Geral;\nIII - Consultoria-Geral.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Compete à Procuradoria Jurídica do Tribunal de Contas:\nI - representar judicialmente o Tribunal de Contas, adotando as medidas cabíveis para a preservação de seus interesses institucionais, de suas prerrogativas e de sua autonomia e independência constitucional, em face dos demais Poderes, órgãos e entidades;\nII - receber citações, intimações e notificações relativas a processos judiciais ou administrativos endereçadas ao Presidente ou nas quais o Tribunal seja parte ou interessado;\n(Inciso objeto de interpretação conforme à Constituição nos autos da ADI 7441. Modulados os efeitos da decisão, nos termos do acórdão publicado no Diário da Justiça Eletrônico em 7/10/2025. Trânsito em julgado em 15/10/2025).\nIII - auxiliar a Advocacia-Geral do Estado nos processos ou ações de interesse do Tribunal e fornecer informações e documentos relativos a processos ou procedimentos que possam resultar na responsabilização de agentes causadores de danos ao Estado ou a município mineiro;\nIV - acompanhar a legislação e as decisões proferidas pelo Poder Judiciário que contemplem matérias de interesse do Tribunal;\nV - exercer as funções de consultoria e assessoria jurídicas da Presidência e, nos termos de ato normativo próprio, dos demais órgãos do Tribunal;\nVI - prestar informações nos mandados de segurança impetrados contra decisões do Tribunal ou contra atos praticados por seu Presidente ou por qualquer de seus membros;\nVII - manifestar-se, quando demandado, nos projetos de ato normativo do Tribunal, quanto à padronização, à adequação à técnica legislativa e à conformidade com o ordenamento jurídico;\nVIII - opinar, previamente, quanto ao cumprimento de decisões judiciais e aos pedidos administrativos de extensão de julgados;\nIX - desempenhar outras atribuições jurídicas, conforme definido em ato normativo próprio.\n§ 1º - Não compete à Procuradoria Jurídica do Tribunal de Contas opinar sobre a nomeação de Conselheiros do Tribunal de Contas.\n§ 2º - É vedado a qualquer órgão do Tribunal de Contas dispor sobre condições e procedimentos para a escolha, a nomeação e a posse de Conselheiros do Tribunal de Contas, devendo ser observados exclusivamente os requisitos previstos na Constituição do Estado e na Constituição da República.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - São atribuições do Procurador-Geral:\nI - chefiar a Procuradoria Jurídica;\nII - superintender e coordenar as atividades da Procuradoria Jurídica e orientar sua atuação;\nIII - opinar na abertura de processo de sindicância e indicar a instauração de processo administrativo disciplinar relativo a membro da Procuradoria Jurídica;\nIV - requisitar aos órgãos da administração pública documentos, exames, diligências e esclarecimentos necessários ao desempenho das funções da Procuradoria Jurídica;\nV - avocar, motivadamente, processo ou matéria que esteja sob exame de qualquer servidor da Procuradoria Jurídica;\nVI - receber as citações iniciais ou comunicações referentes a quaisquer ações ou processos ajuizados contra o Tribunal de Contas ou nos quais deva intervir a Procuradoria Jurídica;\nVII - ajuizar as ações ou adotar as medidas que entender necessárias à defesa dos interesses do Tribunal;\nVIII - delegar a competência prevista no inciso VII.\n§ 1º - Poderão ser estabelecidas, em ato normativo próprio, outras atribuições privativas do Procurador-Geral.\n§ 2º - Salvo nos casos de medidas urgentes e acautelatórias, o exercício da competência prevista no inciso VII do caput depende de expressa autorização da Presidência.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - São atribuições do Subprocurador-Geral:\nI - auxiliar o Procurador-Geral no exercício das atribuições de superintender e coordenar as atividades da Procuradoria e de orientar sua atuação;\nII - na ausência ou impedimento do Procurador-Geral, receber as citações, intimações, notificações ou comunicações relativas a processos judiciais em que o Tribunal seja parte ou interessado;\nIII - substituir o Procurador-Geral em seus afastamentos, impedimentos ou suspeições;\nIV - exercer, por delegação do Procurador-Geral, as atribuições previstas no art. 4º;\nV - exercer outras atribuições previstas em ato normativo próprio.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - São atribuições do Consultor-Geral:\nI - superintender e coordenar as atividades da Consultoria-Geral e orientar sua atuação, em auxílio ao Procurador-Geral;\nII - exercer as funções de consultoria e assessoria jurídicas da Presidência e, nos termos de ato normativo próprio, das demais unidades do Tribunal;\nIII - manifestar-se, nos projetos de ato normativo do Tribunal, quanto à padronização, à adequação à técnica legislativa e à conformidade com o ordenamento jurídico;\nIV - exercer outras atribuições previstas em ato normativo próprio.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - A Procuradoria Jurídica será regulamentada em ato normativo do Tribunal de Contas, nos termos de sua lei orgânica.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Ficam criados os cargos de provimento em comissão de Procurador-Geral do Tribunal de Contas e de Subprocurador-Geral do Tribunal de Contas.\nParágrafo único - Em decorrência do disposto no caput, ficam acrescentadas, no Quadro de Cargos de Provimento em Comissão com denominação Específica do Tribunal de Contas do Estado, constante no item I.1 do Anexo I da Lei nº 19.572, de 10 de agosto de 2011, as linhas referentes aos cargos de provimento em comissão de Procurador-Geral e de Subprocurador-Geral, na forma do Anexo desta lei complementar.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - O cargo de provimento em comissão de Procurador-Geral é de recrutamento amplo e provido por livre nomeação pelo Presidente dentre brasileiros inscritos na Ordem dos Advogados do Brasil - OAB.\n§ 1º - O cargo de provimento em comissão de Subprocurador-Geral é de recrutamento limitado aos servidores da carreira de Procurador Jurídico.\n§ 2º - Até o preenchimento dos cargos de provimento efetivo de Procurador Jurídico por ocasião do concurso público, será permitida a nomeação de servidores efetivos de outras carreiras do Tribunal de Contas, bem como de recrutamento amplo, para o cargo em comissão a que se refere o § 1º.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - O servidor efetivo que for investido em cargo em comissão da Procuradoria Jurídica receberá o vencimento do cargo comissionado ou o valor de sua remuneração acrescido de 65% (sessenta e cinco por cento) do valor do vencimento do cargo comissionado, de acordo com sua opção no ato de posse.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - Ficam criados cinco cargos de provimento efetivo de Procurador Jurídico, cuja carreira será estabelecida em lei.\n§ 1º - Os Procuradores Jurídicos serão nomeados após aprovação em concurso público de provas ou de provas e títulos.\n§ 2º - São atribuições dos Procuradores Jurídicos as competências da Procuradoria Jurídica do Tribunal de Contas previstas no art. 3º desta lei complementar.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - Poderão ser lotados na Procuradoria Jurídica, como pessoal de apoio, servidores do Quadro dos Serviços Auxiliares do Tribunal de Contas.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - A perda de prazo em processo judicial ou o exercício negligente das atribuições dos cargos a que se refere esta lei complementar são motivos para a instauração de processo administrativo, na forma da lei.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - O caput do art. 6º da Lei Complementar nº 102, de 17 de janeiro de 2008, passa a vigorar com a seguinte redação:\n\"Art. 6º - Integram a estrutura organizacional do Tribunal a Auditoria, o Ministério Público junto ao Tribunal, o Tribunal Pleno, as Câmaras, a Presidência, a Vice-Presidência, a Corregedoria, a Ouvidoria, a Procuradoria Jurídica, a Escola de Contas e Capacitação Professor Pedro Aleixo e os Serviços Auxiliares.\".\n(Artigo declarado inconstitucional nos autos da ADI 7441. Modulados os efeitos da decisão, nos termos do acórdão publicado no Diário da Justiça Eletrônico em 7/10/2025. Trânsito em julgado em 15/10/2025).\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16 - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 30 de junho de 2022; 234º da Inconfidência Mineira e 201º da Independência do Brasil.\nROMEU ZEMA NETO\nANEXO\n\"ANEXO I\nI - Quadro de Cargos de Provimento em Comissão de Direção, Chefia e Assessoramento da Secretaria do Tribunal de Contas\nI.1. - Cargos de Provimento em Comissão com denominação específica:\nCargo\nCódigo\nQuantitativo\nVencimento (em R$)\nProcurador-Geral\nPGTC\n1\n23.256,82\nSubprocurador-Geral\nSPTC\n2\n21.142,56\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALMG; Lei Complementar nº 167, de 2022 was altered on 4 date(s) the record cites, the latest 2025-10-15. From the \"textoConsolidado\" field of the ALMG record.",
+     "in_force_basis": "Historical ALMG consolidation date retained: 2025-10-15, trânsito em julgado of ADI 7441 stated in the official annotations. The same annotations distinguish acórdão publication on 2025-10-07 and modulation of effects; full court-effective chronology remains unverified."
+    }
+   ]
+  },
+  {
+   "slug": "lcp-2023-0171",
+   "short": "LC 171/2023",
+   "title": "Lei Complementar nº 171, de 2023",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/171/2023/",
+   "first_law": "lcp-2023-0171",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-10",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/171/2023?formato=json",
+     "sha256": "e54a7ac89df3f5be3c17b625fb00df2835b41d30d5e94c579aec000ab046246d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Dispõe sobre a transposição e a transferência dos saldos constantes dos Fundos de Saúde dos municípios, provenientes de repasses da Secretaria de Estado de Saúde, e de saldos financeiros resultantes de parcerias e convênios firmados com o Estado, e dá outras providências.\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DE MINAS GERAIS, no exercício das funções de GOVERNADOR DO ESTADO,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Ficam autorizadas aos municípios, até o final do exercício financeiro de 2023, a transposição e a transferência dos saldos constantes de seus Fundos de Saúde provenientes de repasses da Secretaria de Estado de Saúde - SES -, bem como a transposição e a transferência de saldos financeiros remanescentes de exercícios anteriores resultantes de parcerias e convênios firmados com o Estado.\n§ 1º - São também considerados saldos passíveis das transposições e transferências de que trata o caput a sobra de recursos públicos estaduais correspondente ao custeio total ou parcial, com recursos próprios do município, dos objetos e compromissos estabelecidos em atos normativos do Sistema Único de Saúde - SUS - ou em instrumentos celebrados entre Estado e município.\n§ 2º - Para realizarem a transposição ou a transferência de que trata este artigo, os municípios deverão ter cumprido os objetos e compromissos previamente estabelecidos em atos normativos do SUS ou em instrumentos celebrados entre Estado e município.\n§ 3º - Em caso de descumprimento do disposto no § 2º, a transposição e a transferência previstas nesta lei complementar poderão ser realizadas se o município demonstrar a impossibilidade material de cumprir o disposto no referido parágrafo ou a desnecessidade da ação de saúde prevista no instrumento a que se vinculam os recursos.\n§ 4º - Para fins do disposto no § 3º, os municípios deverão celebrar novo instrumento jurídico ou termo aditivo em instrumento em vigor.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A transposição e a transferência de saldos financeiros de que trata esta lei complementar serão destinadas exclusivamente à realização de ações e serviços públicos de saúde, segundo os critérios definidos pelos arts. 2º e 3º da Lei Complementar Federal nº 141, de 13 de janeiro de 2012.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Na transposição e na transferência de saldos financeiros de que trata esta lei complementar, os municípios darão ciência aos respectivos Conselhos de Saúde e incluirão os recursos financeiros transpostos e transferidos na Programação Anual de Saúde e na respectiva lei orçamentária anual, com indicação da nova categoria econômica a ser vinculada.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Os municípios que realizarem a transposição ou a transferência de que trata esta lei complementar deverão comprovar a execução orçamentária e financeira no respectivo Relatório Anual de Gestão.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Os valores relacionados à transposição e à transferência de saldos financeiros de que trata esta lei complementar não serão considerados parâmetros para os cálculos de futuros repasses financeiros por parte da SES.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Fica autorizada aos municípios, até o final do exercício financeiro de 2023, a utilização de saldos financeiros a que se refere o caput do art. 1º para o cumprimento das obrigações e compromissos estabelecidos em instrumento jurídico cuja vigência tenha se encerrado até a data de publicação desta lei complementar ou que venha a se encerrar até 31 de dezembro de 2023, com as mesmas regras estabelecidas nos instrumentos jurídicos originais, ressalvados os casos em que forem constatadas, pelos órgãos competentes, irregularidades insanáveis.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 9 de maio de 2023; 235º da Inconfidência Mineira e 202º da Independência do Brasil.\nTADEU MARTINS LEITE\n"
+      }
+     },
+     "note": "As enacted, from the ALMG original texto field. In-force basis: publication in Minas Gerais Diário do Executivo on 2023-05-10; the act expressly enters into force on publication.",
+     "in_force_basis": "ALMG official publication record: Minas Gerais Diário do Executivo, 2023-05-10; LC 171/2023, article 7, expressly enters into force on publication."
+    },
+    {
+     "from": "2023-12-28",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/172/2023?formato=json",
+     "sha256": "3462d21a76614017d793527f901ac51e990cc69b1d1e75e041e99bc33a6d12cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Dispõe sobre a transposição e a transferência dos saldos constantes dos Fundos de Saúde dos municípios, provenientes de repasses da Secretaria de Estado de Saúde, e de saldos financeiros resultantes de parcerias e convênios firmados com o Estado, e dá outras providências.\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DE MINAS GERAIS, no exercício das funções de GOVERNADOR DO ESTADO,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Ficam autorizadas aos municípios, até o final do exercício financeiro de 2024, a transposição e a transferência dos saldos constantes de seus Fundos de Saúde provenientes de repasses da Secretaria de Estado de Saúde - SES -, bem como a transposição e a transferência de saldos financeiros remanescentes de exercícios anteriores resultantes de parcerias e convênios firmados com o Estado.\n§ 1º - São também considerados saldos passíveis das transposições e transferências de que trata o caput a sobra de recursos públicos estaduais correspondente ao custeio total ou parcial, com recursos próprios do município, dos objetos e compromissos estabelecidos em atos normativos do Sistema Único de Saúde - SUS - ou em instrumentos celebrados entre Estado e município.\n§ 2º - Para realizarem a transposição ou a transferência de que trata este artigo, os municípios deverão ter cumprido os objetos e compromissos previamente estabelecidos em atos normativos do SUS ou em instrumentos celebrados entre Estado e município.\n§ 3º - Em caso de descumprimento do disposto no § 2º, a transposição e a transferência previstas nesta lei complementar poderão ser realizadas se o município demonstrar a impossibilidade material de cumprir o disposto no referido parágrafo ou a desnecessidade da ação de saúde prevista no instrumento a que se vinculam os recursos.\n§ 4º - Para fins do disposto no § 3º, os municípios deverão celebrar novo instrumento jurídico ou termo aditivo em instrumento em vigor.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A transposição e a transferência de saldos financeiros de que trata esta lei complementar serão destinadas exclusivamente à realização de ações e serviços públicos de saúde, segundo os critérios definidos pelos arts. 2º e 3º da Lei Complementar Federal nº 141, de 13 de janeiro de 2012.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Na transposição e na transferência de saldos financeiros de que trata esta lei complementar, os municípios darão ciência aos respectivos Conselhos de Saúde e incluirão os recursos financeiros transpostos e transferidos na Programação Anual de Saúde e na respectiva lei orçamentária anual, com indicação da nova categoria econômica a ser vinculada.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Os municípios que realizarem a transposição ou a transferência de que trata esta lei complementar deverão comprovar a execução orçamentária e financeira no respectivo Relatório Anual de Gestão.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Os valores relacionados à transposição e à transferência de saldos financeiros de que trata esta lei complementar não serão considerados parâmetros para os cálculos de futuros repasses financeiros por parte da SES.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Fica autorizada aos municípios, até o final do exercício financeiro de 2023, a utilização de saldos financeiros a que se refere o caput do art. 1º para o cumprimento das obrigações e compromissos estabelecidos em instrumento jurídico cuja vigência tenha se encerrado até a data de publicação desta lei complementar ou que venha a se encerrar até 31 de dezembro de 2023, com as mesmas regras estabelecidas nos instrumentos jurídicos originais, ressalvados os casos em que forem constatadas, pelos órgãos competentes, irregularidades insanáveis.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 9 de maio de 2023; 235º da Inconfidência Mineira e 202º da Independência do Brasil.\nTADEU MARTINS LEITE\n"
+      }
+     },
+     "credits": {
+      "art-0001": [
+       "lcp-2023-0172"
+      ]
+     },
+     "note": "Official original text with the caput of article 1 replaced by LC 172/2023 article 1. In-force basis: official publication on 2023-12-28 and LC 172/2023 article 3.",
+     "in_force_basis": "LC 172/2023 article 1 supplies this amendment; article 3 commences on publication. ALMG records Minas Gerais Diário do Executivo publication on 2023-12-28."
+    },
+    {
+     "from": "2024-06-15",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/175/2024?formato=json",
+     "sha256": "4648617fe990e95ecad0d774ed4422833340f469a6b3da3d81fda21977040449",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Dispõe sobre a transposição e a transferência dos saldos constantes dos Fundos de Saúde dos municípios, provenientes de repasses da Secretaria de Estado de Saúde, e de saldos financeiros resultantes de parcerias e convênios firmados com o Estado, e dá outras providências.\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DE MINAS GERAIS, no exercício das funções de GOVERNADOR DO ESTADO,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Ficam autorizadas aos municípios, até o final do exercício financeiro de 2024, a transposição e a transferência dos saldos constantes de seus Fundos de Saúde provenientes de repasses da Secretaria de Estado de Saúde - SES -, bem como a transposição e a transferência de saldos financeiros remanescentes de exercícios anteriores resultantes de parcerias e convênios firmados com o Estado.\n§ 1º - São também considerados saldos passíveis das transposições e transferências de que trata o caput a sobra de recursos públicos estaduais correspondente ao custeio total ou parcial, com recursos próprios do município, dos objetos e compromissos estabelecidos em atos normativos do Sistema Único de Saúde - SUS - ou em instrumentos celebrados entre Estado e município.\n§ 2º - Para realizarem a transposição ou a transferência de que trata este artigo, os municípios deverão ter cumprido os objetos e compromissos previamente estabelecidos em atos normativos do SUS ou em instrumentos celebrados entre Estado e município.\n§ 3º - Em caso de descumprimento do disposto no § 2º, a transposição e a transferência previstas nesta lei complementar poderão ser realizadas se o município demonstrar a impossibilidade material de cumprir o disposto no referido parágrafo ou a desnecessidade da ação de saúde prevista no instrumento a que se vinculam os recursos.\n§ 4º - Para fins do disposto no § 3º, os municípios deverão celebrar novo instrumento jurídico ou termo aditivo em instrumento em vigor.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A transposição e a transferência de saldos financeiros de que trata esta lei complementar serão destinadas exclusivamente à realização de ações e serviços públicos de saúde, segundo os critérios definidos pelos arts. 2º e 3º da Lei Complementar Federal nº 141, de 13 de janeiro de 2012.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Na transposição e na transferência de saldos financeiros de que trata esta lei complementar, os municípios darão ciência aos respectivos Conselhos de Saúde e incluirão os recursos financeiros transpostos e transferidos na Programação Anual de Saúde e na respectiva lei orçamentária anual, com indicação da nova categoria econômica a ser vinculada.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Os municípios que realizarem a transposição ou a transferência de que trata esta lei complementar deverão comprovar a execução orçamentária e financeira no respectivo Relatório Anual de Gestão.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Os valores relacionados à transposição e à transferência de saldos financeiros de que trata esta lei complementar não serão considerados parâmetros para os cálculos de futuros repasses financeiros por parte da SES.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Fica autorizada aos municípios, até o final do exercício financeiro de 2023, a utilização de saldos financeiros a que se refere o caput do art. 1º para o cumprimento das obrigações e compromissos estabelecidos em instrumento jurídico cuja vigência tenha se encerrado até a data de publicação desta lei complementar ou que venha a se encerrar até 31 de dezembro de 2023, com as mesmas regras estabelecidas nos instrumentos jurídicos originais, ressalvados os casos em que forem constatadas, pelos órgãos competentes, irregularidades insanáveis.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 9 de maio de 2023; 235º da Inconfidência Mineira e 202º da Independência do Brasil.\nTADEU MARTINS LEITE\n"
+      },
+      "art-0002-a": {
+       "label": "Art. 2º-A",
+       "kind": "article",
+       "text": "Art. 2º-A - A execução dos recursos provenientes do pagamento da dívida do Programa de Fortalecimento e Melhoria da Qualidade dos Hospitais do SUS-MG - Pro-Hosp - pelo Fundo Estadual de Saúde respeitará a destinação definida nas resoluções de origem, sendo vedada a transposição ou transferência, pelos municípios, para outra finalidade ou beneficiário.\n"
+      }
+     },
+     "credits": {
+      "art-0002-a": [
+       "lcp-2024-0175"
+      ]
+     },
+     "note": "Preceding official wording with article 2-A inserted by LC 175/2024 article 1. In-force basis: official publication on 2024-06-15 and LC 175/2024 article 5.",
+     "in_force_basis": "LC 175/2024 article 1 supplies this amendment; article 5 commences on publication. ALMG records Minas Gerais Diário do Executivo publication on 2024-06-15."
+    },
+    {
+     "from": "2025-10-21",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/171/2023?formato=json",
+     "sha256": "a065e814ecce2f1a1e92e19471edad1c206a6f4aa952c0199e9f6f0a490c0dde",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Dispõe sobre a transposição e a transferência dos saldos constantes dos Fundos de Saúde dos municípios, provenientes de repasses da Secretaria de Estado de Saúde, e de saldos financeiros resultantes de parcerias e convênios firmados com o Estado, e dá outras providências.\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DE MINAS GERAIS, no exercício das funções de GOVERNADOR DO ESTADO,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Ficam autorizadas aos municípios e aos consórcios públicos, até o final do exercício financeiro de 2025, a transposição e a transferência dos saldos provenientes de repasses não efetivados da Secretaria de Estado de Saúde - SES - e a transposição e a transferência de saldos financeiros remanescentes de exercícios anteriores, resultantes de parcerias e convênios firmados com o Estado até a data de publicação desta lei complementar.\n§ 1º - São também considerados saldos passíveis das transposições e das transferências de que trata o caput a sobra de recursos públicos estaduais correspondente ao custeio total ou parcial, com recursos próprios do município, dos objetos e dos compromissos estabelecidos em atos normativos do Sistema Único de Saúde - SUS - ou em instrumentos celebrados entre Estado e município ou entre Estado e consórcio público.\n§ 2º - Para realizarem a transposição ou a transferência de que trata este artigo, os municípios e os consórcios públicos deverão ter cumprido os objetos e os compromissos previamente estabelecidos em atos normativos do SUS ou em instrumentos celebrados entre Estado e município ou entre Estado e consórcio público.\n§ 3º - Em caso de descumprimento do disposto no § 2º, a transposição e a transferência previstas nesta lei complementar poderão ser realizadas se o município ou o consórcio público demonstrar a impossibilidade material de cumprir o disposto no referido parágrafo ou a desnecessidade da ação de saúde prevista no instrumento a que se vinculam os recursos.\n§ 4º - Para fins do disposto no § 3º, os municípios e os consórcios públicos deverão celebrar novo instrumento jurídico ou termo aditivo em instrumento em vigor.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A transposição e a transferência de saldos financeiros de que trata esta lei complementar serão destinadas exclusivamente à realização de ações e serviços públicos de saúde, segundo os critérios definidos pelos arts. 2º e 3º da Lei Complementar Federal nº 141, de 13 de janeiro de 2012.\n"
+      },
+      "art-0002-a": {
+       "label": "Art. 2º - A",
+       "kind": "article",
+       "text": "Art. 2º - A - A execução dos recursos provenientes do pagamento da dívida do Programa de Fortalecimento e Melhoria da Qualidade dos Hospitais do SUS-MG - Pro-Hosp - pelo Fundo Estadual de Saúde respeitará a destinação definida nas resoluções de origem, sendo vedada a transposição ou transferência, pelos municípios, para outra finalidade ou beneficiário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Na transposição e na transferência de saldos financeiros de que trata esta lei complementar, os municípios darão ciência aos respectivos Conselhos de Saúde e incluirão os recursos financeiros transpostos e transferidos na Programação Anual de Saúde e na respectiva lei orçamentária anual, com indicação da nova categoria econômica a ser vinculada.\n"
+      },
+      "art-0003-a": {
+       "label": "Art. 3º - A",
+       "kind": "article",
+       "text": "Art. 3º - A - Na transposição e na transferência de saldos financeiros de que trata esta lei complementar, o consórcio público dará ciência ao Conselho de Saúde do município sede do consórcio, aprovará o Plano de Transposição e Transferência na assembleia geral do consórcio e incluirá o referido plano no orçamento do consórcio público.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O município ou o consórcio público que realizar a transposição ou a transferência de que trata esta lei complementar deverá comprovar a execução orçamentária e financeira no respectivo Relatório Anual de Gestão.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Os valores relacionados à transposição e à transferência de saldos financeiros de que trata esta lei complementar não serão considerados parâmetros para os cálculos de futuros repasses financeiros por parte da SES.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Fica autorizada aos municípios e aos consórcios públicos, nos termos de regulamento, a utilização dos saldos a que se refere o caput do art. 1º, nos seguintes prazos:\nI - até o final do exercício financeiro de 2026, caso o instrumento jurídico se encerre até 31 de dezembro de 2025;\nII - até doze meses contados do fim da vigência do instrumento jurídico, caso este se encerre após 31 de dezembro de 2025 e desde que seu objeto tenha sido cumprido.\nParágrafo único - A autorização a que se refere o caput não se aplica aos casos em que forem constatadas, pelos órgãos competentes, irregularidades insanáveis.\n"
+      },
+      "art-0006-a": {
+       "label": "Art. 6º - A",
+       "kind": "article",
+       "text": "Art. 6º - A - Ficam as entidades prestadoras de serviços no âmbito do SUS autorizadas, até o final do exercício financeiro de 2025, a transpor e a transferir os saldos financeiros remanescentes de exercícios anteriores resultantes de resoluções e convênios firmados com o Estado até 27 de dezembro de 2023, desde que cumpridos os objetos neles estabelecidos.\n§ 1º - Fica autorizada às entidades prestadoras de serviço no âmbito do SUS, nos termos de regulamento, a utilização dos saldos a que se refere o caput, nos seguintes prazos:\nI - até o final do exercício financeiro de 2026, caso a resolução ou o convênio se encerre até 31 de dezembro de 2025;\nII - até doze meses contados do fim da vigência da resolução ou do convênio, caso a resolução ou o convênio se encerre após 31 de dezembro de 2025.\n§ 2º - A autorização a que se refere § 1º não se aplica aos casos em que forem constatadas, pelos órgãos competentes, irregularidades insanáveis.\n§ 3º - A utilização dos saldos de que trata o caput restringe-se às ações e aos serviços públicos de saúde, em conformidade com a Lei Complementar Federal nº 141, de 13 de janeiro de 2012.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 9 de maio de 2023; 235º da Inconfidência Mineira e 202º da Independência do Brasil.\nTADEU MARTINS LEITE\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALMG; Lei Complementar nº 171, de 2023 was altered on 6 date(s) the record cites, the latest 2025-10-21. From the \"textoConsolidado\" field of the ALMG record.",
+     "in_force_basis": "LC 186/2025 articles 1–5 amend LC 171/2023; article 7 commences on publication. ALMG records Minas Gerais Diário do Executivo publication on 2025-10-21."
+    }
+   ]
+  },
+  {
+   "slug": "lcp-2023-0172",
+   "short": "LC 172/2023",
+   "title": "Lei Complementar nº 172, de 2023",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/172/2023/",
+   "first_law": "lcp-2023-0172",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-28",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/172/2023?formato=json",
+     "sha256": "3462d21a76614017d793527f901ac51e990cc69b1d1e75e041e99bc33a6d12cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Altera a Lei Complementar nº 171, de 9 de maio de 2023, que dispõe sobre a transposição e a transferência dos saldos constantes dos Fundos de Saúde dos municípios, provenientes de repasses da Secretaria de Estado de Saúde, e de saldos financeiros resultantes de parcerias e convênios firmados com o Estado, e dá outras providências.\nO GOVERNADOR DO ESTADO DE MINAS GERAIS,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O caput do art. 1º da Lei Complementar nº 171, de 9 de maio de 2023, passa a vigorar com a seguinte redação:\n\"Art. 1º - Ficam autorizadas aos municípios, até o final do exercício financeiro de 2024, a transposição e a transferência dos saldos constantes de seus Fundos de Saúde provenientes de repasses da Secretaria de Estado de Saúde - SES -, bem como a transposição e a transferência de saldos financeiros remanescentes de exercícios anteriores resultantes de parcerias e convênios firmados com o Estado.\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Ficam as entidades prestadoras de serviços no âmbito do Sistema Único de Saúde autorizadas, até o final do exercício financeiro de 2024, a transpor e transferir os saldos financeiros remanescentes de exercícios anteriores resultantes de resoluções e convênios firmados com o Estado, desde que cumpridos os objetos neles estabelecidos.\nParágrafo único - A utilização dos saldos de que trata o caput restringe-se às ações e aos serviços públicos de saúde, em conformidade com a Lei Complementar Federal nº 141, de 13 de janeiro de 2012.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 27 de dezembro de 2023; 235º da Inconfidência Mineira e 202º da Independência do Brasil.\nROMEU ZEMA NETO\n"
+      }
+     },
+     "note": "As enacted, from the ALMG original texto field. In-force basis: publication in Minas Gerais Diário do Executivo on 2023-12-28; the act expressly enters into force on publication.",
+     "in_force_basis": "ALMG official publication record: Minas Gerais Diário do Executivo, 2023-12-28; LC 172/2023, article 3, expressly enters into force on publication."
+    },
+    {
+     "from": "2025-10-21",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/172/2023?formato=json",
+     "sha256": "6f86e2acf16d1f54d3801340f3929b6900889105d4dfefac6b065659eeebacd5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Altera a Lei Complementar nº 171, de 9 de maio de 2023, que dispõe sobre a transposição e a transferência dos saldos constantes dos Fundos de Saúde dos municípios, provenientes de repasses da Secretaria de Estado de Saúde, e de saldos financeiros resultantes de parcerias e convênios firmados com o Estado, e dá outras providências.\nO GOVERNADOR DO ESTADO DE MINAS GERAIS,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O caput do art. 1º da Lei Complementar nº 171, de 9 de maio de 2023, passa a vigorar com a seguinte redação:\n\"Art. 1º - Ficam autorizadas aos municípios, até o final do exercício financeiro de 2024, a transposição e a transferência dos saldos constantes de seus Fundos de Saúde provenientes de repasses da Secretaria de Estado de Saúde - SES -, bem como a transposição e a transferência de saldos financeiros remanescentes de exercícios anteriores resultantes de parcerias e convênios firmados com o Estado.\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 27 de dezembro de 2023; 235º da Inconfidência Mineira e 202º da Independência do Brasil.\nROMEU ZEMA NETO\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALMG; Lei Complementar nº 172, de 2023 was altered on 2 date(s) the record cites, the latest 2025-10-21. From the \"textoConsolidado\" field of the ALMG record.",
+     "in_force_basis": "LC 186/2025 article 6 repeals article 2 of LC 172/2023; article 7 commences on publication. ALMG records Minas Gerais Diário do Executivo publication on 2025-10-21."
+    }
+   ]
+  },
+  {
+   "slug": "lcp-2025-0180",
+   "short": "LC 180/2025",
+   "title": "Lei Complementar nº 180, de 2025 (Institui o regime de previdência complementar para parlamentares da assembleia legislativa do estado de minas gerais.)",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/180/2025/",
+   "first_law": "lcp-2025-0180",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-15",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/180/2025?formato=json",
+     "sha256": "1ba759b9742379804f89eab20d34be42d778c8bb925f353fd060a0de61d75c9e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Institui o regime de previdência complementar para parlamentares da Assembleia Legislativa do Estado de Minas Gerais.\nO GOVERNADOR DO ESTADO DE MINAS GERAIS,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I\n## DO REGIME DE PREVIDÊNCIA COMPLEMENTAR\nArt. 1º - Fica instituído o regime de previdência complementar para parlamentares da Assembleia Legislativa do Estado de Minas Gerais, regido pelo art. 202 da Constituição da República e pelas Leis Complementares Federais nºs 108 e 109, ambas de 29 de maio de 2001.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Poderão aderir ao regime de previdência complementar de que trata o art. 1º, por meio de plano de benefícios ofertado nos termos desta lei complementar:\nI - o parlamentar da Assembleia Legislativa que estiver em exercício do mandato, observado o disposto no parágrafo único;\nII - o parlamentar na condição prevista no inciso I do caput do art. 59 da Constituição do Estado que faça opção pela remuneração do mandato nos termos do § 3º desse artigo.\nParágrafo único - O parlamentar vinculado ao instituto a que se refere o caput do art. 37 da Lei Complementar nº 140, de 12 de dezembro de 2016, poderá aderir, sem perda do vínculo previdenciário com esse instituto, ao plano de benefícios de que trata esta lei complementar, não fazendo jus, nessa hipótese, à contrapartida da Assembleia Legislativa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A Assembleia Legislativa patrocinará o plano de benefícios do regime de previdência complementar na forma prevista nesta lei complementar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## DA AUTORIZAÇÃO PARA ADESÃO A ENTIDADE FECHADA DE PREVIDÊNCIA COMPLEMENTAR E DO CONVÊNIO DE ADESÃO\n## Seção I\n## Disposições Gerais\nArt. 4º - Para a implementação do regime de previdência complementar de que trata esta lei complementar, fica a Assembleia Legislativa autorizada a celebrar convênio de adesão com entidade fechada de previdência complementar - EFPC - para prover e administrar plano de benefícios multipatrocinado, com vigência por prazo indeterminado, observadas as disposições das Leis Complementares Federais nºs 108 e 109, de 2001.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Compete à Assembleia Legislativa, na condição de patrocinadora, supervisionar e fiscalizar as atividades decorrentes do convênio a que se refere o art. 4º, podendo, a qualquer tempo, requisitar informações, documentos ou esclarecimentos relativos ao plano de benefícios do regime de previdência complementar.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## Seção II\n## Do Processo de Seleção da Entidade\nArt. 6º - A escolha da EFPC responsável pela administração do plano de benefícios do regime de previdência complementar será precedida de processo seletivo simplificado, conduzido com impessoalidade, publicidade e transparência, que contemple requisitos de qualificação técnica e economicidade indispensáveis à garantia da boa gestão do plano de benefícios.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## CAPÍTULO III\n## DO PLANO DE BENEFÍCIOS\nArt. 7º - O plano de benefícios do regime de previdência complementar de que trata esta lei complementar será estruturado na modalidade de contribuição definida e financiado de acordo com os planos de custeio, na forma do disposto nos arts. 6º e 7º da Lei Complementar Federal nº 108, de 2001.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - A forma de concessão, o cálculo e o pagamento dos benefícios constarão do regulamento do plano, estabelecido pela EFPC em conformidade com as Leis Complementares Federais nºs 108 e 109, ambas de 2001, e com as normas do órgão federal regulador e fiscalizador das entidades fechadas de previdência complementar.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Poderão ser instituídos benefícios para cobrir eventos de risco de invalidez ou morte, conforme estabelecido no regulamento do plano de benefícios do regime de previdência complementar.\nParágrafo único - Para fins do disposto no caput, a EFPC gestora contratará seguro e instituirá contribuição de risco, custeada de forma paritária pela Assembleia Legislativa e pelo participante segurado ou exclusivamente por este último.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO IV\n## DAS FONTES DE RECEITAS E SUAS APLICAÇÕES\nArt. 10 - As fontes de receitas serão definidas no plano de benefícios do regime de previdência complementar de que trata esta lei complementar.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - A contribuição normal do participante segurado terá como base de cálculo:\nI - para o parlamentar vinculado ao Regime Geral de Previdência Social - RGPS -, o valor da parcela do subsídio mensal que for superior ao limite máximo estabelecido para os benefícios desse regime;\nII - para o parlamentar vinculado a Regime Próprio de Previdência Social - RPPS -, o valor do subsídio mensal deduzido da remuneração adotada como base de cálculo para contribuição previdenciária desse regime, sendo vedados:\na) incluir parcela de remuneração que integre a base de cálculo da contribuição para o regime de previdência complementar de que trata o § 14 do art. 40 da Constituição da República;\nb) exceder o valor da base de cálculo previsto no inciso I.\nParágrafo único - Além das contribuições normais, o plano de benefícios do regime de previdência complementar de que trata esta lei complementar poderá prever o aporte de recursos pelos participantes segurados, a título de contribuição facultativa, sem contrapartida da Assembleia Legislativa.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - Em observância ao disposto no § 3º do art. 202 da Constituição da República e no § 1º do art. 6º da Lei Complementar nº 108, de 2001, a alíquota de contribuição normal da patrocinadora será igual à do participante segurado, nos termos de regulamento da Mesa da Assembleia Legislativa, e não poderá exceder o percentual de 8,5% (oito vírgula cinco por cento) aplicado sobre a base de cálculo a que se refere o art. 11.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## CAPÍTULO V\n## DISPOSIÇÕES FINAIS\nArt. 13 - Havendo compatibilidade com o regulamento do plano de benefícios do regime de previdência complementar de que trata esta lei complementar, será permitida a assunção de tempo, ininterrupto ou não, de exercício de mandato legislativo na Assembleia Legislativa anterior à data de adesão do participante ao regime de previdência complementar de que trata esta lei complementar, computado a partir de 13 de dezembro de 2016, data de publicação da Lei Complementar nº 140, de 2016, ao parlamentar em exercício na Assembleia Legislativa após a data de publicação desta lei, nos termos de regulamento da Mesa da Assembleia Legislativa, mediante, ressalvado o disposto no parágrafo único do art. 2º, contribuição paritária do participante e da patrocinadora, observado o disposto no art. 12.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - Ficam revogados os arts. 1º a 36, os §§ 4º e 5º do art. 37 e os arts. 38 e 39 da Lei Complementar nº 140, de 2016.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 14 de janeiro de 2025; 237º da Inconfidência Mineira e 204º da Independência do Brasil.\nROMEU ZEMA NETO\n"
+      }
+     },
+     "note": "As enacted, from the ALMG original texto field. In-force basis: publication in Minas Gerais Diário do Executivo on 2025-01-15; the act expressly enters into force on publication.",
+     "in_force_basis": "ALMG official publication record: Minas Gerais Diário do Executivo, 2025-01-15; LC 180/2025, article 15, expressly enters into force on publication."
+    },
+    {
+     "from": "2025-10-24",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/180/2025?formato=json",
+     "sha256": "bf3a7a6cca5cd954543204d3c6d12414a04a3588b2038c243cbe48ad7fe4036c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Institui o regime de previdência complementar para parlamentares da Assembleia Legislativa do Estado de Minas Gerais.\nO GOVERNADOR DO ESTADO DE MINAS GERAIS,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I\n## DO REGIME DE PREVIDÊNCIA COMPLEMENTAR\nArt. 1º - Fica instituído o regime de previdência complementar para parlamentares da Assembleia Legislativa do Estado de Minas Gerais, regido pelo art. 202 da Constituição da República e pelas Leis Complementares Federais nºs 108 e 109, ambas de 29 de maio de 2001.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Poderão aderir ao regime de previdência complementar de que trata o art. 1º, por meio de plano de benefícios ofertado nos termos desta lei complementar:\nI - o parlamentar da Assembleia Legislativa que estiver em exercício do mandato, observado o disposto no parágrafo único;\nII - o parlamentar na condição prevista no inciso I do caput do art. 59 da Constituição do Estado que faça opção pela remuneração do mandato nos termos do § 3º desse artigo.\nParágrafo único - O parlamentar vinculado ao instituto a que se refere o caput do art. 37 da Lei Complementar nº 140, de 12 de dezembro de 2016, poderá aderir, sem perda do vínculo previdenciário com esse instituto, ao plano de benefícios de que trata esta lei complementar, não fazendo jus, nessa hipótese, à contrapartida da Assembleia Legislativa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A Assembleia Legislativa patrocinará o plano de benefícios do regime de previdência complementar na forma prevista nesta lei complementar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## DA AUTORIZAÇÃO PARA ADESÃO A ENTIDADE FECHADA DE PREVIDÊNCIA COMPLEMENTAR E DO CONVÊNIO DE ADESÃO\n## Seção I\n## Disposições Gerais\nArt. 4º - Para a implementação do regime de previdência complementar de que trata esta lei complementar, fica a Assembleia Legislativa autorizada a celebrar convênio de adesão com entidade fechada de previdência complementar - EFPC - para prover e administrar plano de benefícios multipatrocinado, com vigência por prazo indeterminado, observadas as disposições das Leis Complementares Federais nºs 108 e 109, de 2001.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Compete à Assembleia Legislativa, na condição de patrocinadora, supervisionar e fiscalizar as atividades decorrentes do convênio a que se refere o art. 4º, podendo, a qualquer tempo, requisitar informações, documentos ou esclarecimentos relativos ao plano de benefícios do regime de previdência complementar.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## Seção II\n## Do Processo de Seleção da Entidade\nArt. 6º - A escolha da EFPC responsável pela administração do plano de benefícios do regime de previdência complementar será precedida de processo seletivo simplificado, conduzido com impessoalidade, publicidade e transparência, que contemple requisitos de qualificação técnica e economicidade indispensáveis à garantia da boa gestão do plano de benefícios.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## CAPÍTULO III\n## DO PLANO DE BENEFÍCIOS\nArt. 7º - O plano de benefícios do regime de previdência complementar de que trata esta lei complementar será estruturado na modalidade de contribuição definida e financiado de acordo com os planos de custeio, na forma do disposto nos arts. 6º e 7º da Lei Complementar Federal nº 108, de 2001.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - A forma de concessão, o cálculo e o pagamento dos benefícios constarão do regulamento do plano, estabelecido pela EFPC em conformidade com as Leis Complementares Federais nºs 108 e 109, ambas de 2001, e com as normas do órgão federal regulador e fiscalizador das entidades fechadas de previdência complementar.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Poderão ser instituídos benefícios para cobrir eventos de risco de invalidez ou morte, conforme estabelecido no regulamento do plano de benefícios do regime de previdência complementar.\nParágrafo único - Para fins do disposto no caput, a EFPC gestora contratará seguro e instituirá contribuição de risco, custeada de forma paritária pela Assembleia Legislativa e pelo participante segurado ou exclusivamente por este último.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO IV\n## DAS FONTES DE RECEITAS E SUAS APLICAÇÕES\nArt. 10 - As fontes de receitas serão definidas no plano de benefícios do regime de previdência complementar de que trata esta lei complementar.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - A contribuição normal do participante segurado terá como base de cálculo:\nI - para o parlamentar vinculado ao Regime Geral de Previdência Social - RGPS -, o valor da parcela do subsídio mensal que for superior ao limite máximo estabelecido para os benefícios desse regime;\nII - para o parlamentar vinculado a Regime Próprio de Previdência Social - RPPS -, o valor do subsídio mensal deduzido da remuneração adotada como base de cálculo para contribuição previdenciária desse regime, sendo vedados:\na) incluir parcela de remuneração que integre a base de cálculo da contribuição para o regime de previdência complementar de que trata o § 14 do art. 40 da Constituição da República;\nb) exceder o valor da base de cálculo previsto no inciso I.\nParágrafo único - Além das contribuições normais, o plano de benefícios do regime de previdência complementar de que trata esta lei complementar poderá prever o aporte de recursos pelos participantes segurados, a título de contribuição facultativa, sem contrapartida da Assembleia Legislativa.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - Em observância ao disposto no § 3º do art. 202 da Constituição da República e no § 1º do art. 6º da Lei Complementar nº 108, de 2001, a alíquota de contribuição normal da patrocinadora será igual à do participante segurado, nos termos de regulamento da Mesa da Assembleia Legislativa, e não poderá exceder o percentual de 8,5% (oito vírgula cinco por cento) aplicado sobre a base de cálculo a que se refere o art. 11.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## CAPÍTULO V\n## DISPOSIÇÕES FINAIS\nArt. 13 - Havendo compatibilidade com o regulamento do plano de benefícios do regime de previdência complementar de que trata esta lei complementar, será permitida a assunção de tempo, ininterrupto ou não, de exercício de mandato legislativo na Assembleia Legislativa anterior à data de adesão do participante ao regime de previdência complementar de que trata esta lei complementar, computado a partir de 13 de dezembro de 2016, data de publicação da Lei Complementar nº 140, de 2016, ao parlamentar em exercício na Assembleia Legislativa após a data de publicação desta lei, nos termos de regulamento da Mesa da Assembleia Legislativa, mediante, ressalvado o disposto no parágrafo único do art. 2º, contribuição paritária do participante e da patrocinadora, observado o disposto no art. 12.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - Ficam revogados os arts. 1º a 36, os §§ 4º e 5º do art. 37 e os arts. 38 e 39 da Lei Complementar nº 140, de 2016.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 14 de janeiro de 2025; 237º da Inconfidência Mineira e 204º da Independência do Brasil.\nROMEU ZEMA NETO\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALMG; Lei Complementar nº 180, de 2025 was altered on 2 date(s) the record cites, the latest 2025-10-24. From the \"textoConsolidado\" field of the ALMG record."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "sources": [
+  {
+   "name": "ALMG official original text and publication record",
+   "url": "https://dadosabertos.almg.gov.br",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Assembleia Legislativa do Estado de Minas Gerais (ALMG), Legislação Mineira, dadosabertos.almg.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial is authoritative."
+  }
+ ],
+ "decisions": [
+  "History backfill: the official original texto field is added on the publication day specified by the act’s own commencement clause. Every previously recorded version is retained unchanged. Intermediate wordings are included only when independently established by the official source.",
+  "Pure punctuation paragraphs and textual annexes in original text are retained. No OCR or model-generated law text is used.",
+  "LC 171/2023 intermediate wordings on 2023-12-28 and 2024-06-15 are reconstructed from official LC 172/2023 and LC 175/2024 quotes. Replaying LC 186/2025 then matches every unchanged published provision word for word and punctuation for punctuation. Three article suffixes differ only in typesetting spaces; published text is retained unchanged.",
+  "Structured in_force_basis fields supply correction trailers for original/intermediate backfills and endpoint restorations. Existing words and dates are retained; judicial chronology and the inherited LC 180/2025 endpoint-date question remain held."
+ ],
+ "ai_use": [
+  "GPT-6 wrote parsing and validation code and selected official records; all legal words and dates come from ALMG."
+ ]
+}

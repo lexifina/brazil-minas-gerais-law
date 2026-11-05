@@ -1,0 +1,170 @@
+{
+ "corrects": "20-lc-03.json",
+ "country": {
+  "code": "BR-MG",
+  "name": "Minas Gerais",
+  "slug": "brazil-minas-gerais",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de Minas Gerais (ALMG)",
+   "email": "almg@almg.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. Minas Gerais laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Minas Gerais Diário do Executivo (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de Minas Gerais (ALMG), Legislação Mineira, dadosabertos.almg.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial is authoritative."
+ },
+ "laws": {
+  "lcp-2019-0149": {
+   "label": "Lei Complementar nº 149, de 2019",
+   "title": "Altera a lei complementar nº 59, de 18 de janeiro de 2001, que contém a organização e a divisão judiciárias do estado de minas gerais, para unificar os quadros de pessoal das justiças de primeira e segunda instâncias, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2019-11-08",
+   "published": "2019-11-09",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/149/2019/",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lcp-2019-0149",
+   "short": "LC 149/2019",
+   "title": "Lei Complementar nº 149, de 2019",
+   "url": "https://www.almg.gov.br/legislacao-mineira/LCP/149/2019/",
+   "first_law": "lcp-2019-0149",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-09",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/149/2019?formato=json",
+     "sha256": "1c4a66b58e84f4b755a64ce3335117ed51856f95b24e736b70282a0710c23260",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Altera a Lei Complementar nº 59, de 18 de janeiro de 2001, que contém a organização e a divisão judiciárias do Estado de Minas Gerais, para unificar os Quadros de Pessoal das Justiças de Primeira e Segunda Instâncias, e dá outras providências.\nO GOVERNADOR DO ESTADO DE MINAS GERAIS,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica acrescentado ao Capítulo IV do Título II do Livro V da Lei Complementar nº 59, de 18 de janeiro de 2001, o seguinte art. 249-A:\n\"Art. 249-A - Aplicam-se aos servidores do Tribunal de Justiça Militar, no que couber, os dispositivos desta lei relativos a direitos e deveres dos servidores.\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica acrescentado ao Capítulo I do Título III do Livro V da Lei Complementar nº 59, de 2001, o seguinte art. 249-B:\n\"Art. 249-B - A organização dos órgãos auxiliares dos Juízos será fixada em regulamento expedido pelo Tribunal de Justiça.\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O Título IV do Livro V da Lei Complementar nº 59, de 2001, passa a denominar-se: \"Dos Servidores do Poder Judiciário do Estado de Minas Gerais\".\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A Seção I do Capítulo I do Título IV do Livro V da Lei Complementar nº 59, de 2001, passa a denominar-se: \"Do Provimento dos Cargos de Servidores do Poder Judiciário do Estado de Minas Gerais\".\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Ficam acrescentados à Seção I do Capítulo I do Título IV do Livro V da Lei Complementar nº 59, de 2001, os seguintes arts. 257-A e 257-B:\n\"Art. 257-A - Os cargos do Quadro de Pessoal dos Servidores do Poder Judiciário do Estado de Minas Gerais destinam-se ao exercício das funções desempenhadas nos órgãos auxiliares do Tribunal de Justiça e nos órgãos auxiliares dos Juízos.\n"
+      },
+      "art-0257-b": {
+       "label": "Art. 257-B",
+       "kind": "article",
+       "text": "Art. 257-B - O Quadro de Pessoal de que trata o art. 257-A é composto por cargos de provimento efetivo, cargos de provimento em comissão e funções de confiança, previstos em lei de iniciativa do Tribunal de Justiça.\n§ 1º - A nomeação para os cargos integrantes do Quadro de Pessoal a que se refere o caput deste artigo será feita pelo Presidente do Tribunal de Justiça, de acordo com as condições e a forma de provimento estabelecidas em lei.\n§ 2º - O ingresso na classe inicial das carreiras dos cargos de provimento efetivo a que se refere o caput deste artigo far-se-á por meio de nomeação e posse, após aprovação em concurso público, perante comissão examinadora nomeada e composta nos termos estabelecidos no Regimento Interno do Tribunal de Justiça.\n§ 3º - Na realização do concurso público a que se refere o § 2º deste artigo, serão observados os princípios da centralização, para a abertura do concurso e a elaboração das provas, e da regionalização, para a aplicação das provas.\n§ 4º - A lotação e as atribuições dos cargos previstos no caput deste artigo serão estabelecidas em regulamento expedido pelo Tribunal de Justiça.\".\nArt. 6º - A Seção II do Capítulo I do Título IV do Livro V da Lei Complementar nº 59, de 2001, passa a denominar-se: \"Da Movimentação dos Servidores do Quadro de Pessoal do Poder Judiciário do Estado de Minas Gerais\".\nArt. 7º - Os arts. 260, 264 e 270 da Lei Complementar nº 59, de 2001, passam a vigorar com a seguinte redação:\n\"Art. 260 - Poderá ocorrer movimentação de servidores do Quadro de Cargos de Provimento Efetivo do Poder Judiciário do Estado de Minas Gerais, mediante requerimento dirigido ao Presidente do Tribunal de Justiça, observadas a conveniência administrativa e as normas estabelecidas em regulamento expedido pelo órgão competente do Tribunal de Justiça.\n§ 1º - O requerimento a que se refere o caput deverá conter manifestação dos superiores de maior grau hierárquico das áreas de lotação envolvidas.\n§ 2º - Será motivada a manifestação mencionada no § 1º contrária ao pedido de movimentação de que trata o caput.\n(...)\n"
+      },
+      "art-0264": {
+       "label": "Art. 264",
+       "kind": "article",
+       "text": "Art. 264 - A licença para tratar de interesses particulares, requerida por servidor, somente poderá ser concedida após cumprido o estágio probatório e terá a duração máxima de dois anos, vedadas a prorrogação e a renovação dentro dos três anos seguintes ao seu término.\n(...)\n"
+      },
+      "art-0270": {
+       "label": "Art. 270",
+       "kind": "article",
+       "text": "Art. 270 - A substituição de servidores do Quadro de Pessoal do Poder Judiciário do Estado de Minas Gerais será feita de acordo com critérios estabelecidos em ato normativo do órgão indicado no Regimento Interno do Tribunal de Justiça.\".\nArt. 8º - Os incisos I e IV do caput do art. 289 da Lei Complementar nº 59, de 2001, passam a vigorar com a seguinte redação:\n\"Art. 289 - (...)\nI - pelo Presidente do Tribunal, por proposição do Corregedor-Geral de Justiça ou do Diretor do Foro, quando se tratar de demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão ou destituição de função comissionada imposta aos servidores lotados nas Secretarias do Tribunal de Justiça e da Corregedoria-Geral de Justiça e nos órgãos auxiliares da Justiça de primeiro grau;\n(...)\nIV - pelo Corregedor-Geral de Justiça, quando se tratar de advertência ou suspensão imposta aos servidores lotados nas Secretarias do Tribunal de Justiça e da Corregedoria-Geral de Justiça e nos órgãos auxiliares da Justiça de primeiro grau, sem prejuízo do disposto no inciso V;\".\nArt. 9º - O art. 291 da Lei Complementar nº 59, de 2001, passa a vigorar com a seguinte redação:\n\"Art. 291 - A autoridade, o superior hierárquico ou o interessado que tiver ciência de abuso, erro, ilícito, irregularidade ou omissão imputados a servidor lotado nas Secretarias do Tribunal de Justiça e da Corregedoria-Geral de Justiça e nos órgãos auxiliares da Justiça de primeiro grau comunicará o fato ao Corregedor-Geral de Justiça e, no caso de servidor lotado nos órgãos auxiliares da Justiça de primeiro grau, ao Diretor do Foro da respectiva comarca, remetendo os elementos colhidos para apuração mediante a instauração de sindicância ou processo administrativo disciplinar.\".\nArt. 10 - O caput do art. 292 da Lei Complementar nº 59, de 2001, passa a vigorar com a seguinte redação:\n\"Art. 292 - As denúncias sobre abuso, erro, ilícito, irregularidade ou omissão imputados a servidor lotado nas Secretarias do Tribunal de Justiça e da Corregedoria-Geral de Justiça e nos órgãos auxiliares da Justiça de primeiro grau serão objeto de apuração, desde que contenham a identificação do denunciante.\".\nArt. 11 - O inciso I do art. 309 da Lei Complementar nº 59, de 2001, passa a vigorar com a seguinte redação:\n\"Art. 309 - (...)\nI - ao Tribunal de Justiça, no caso de Desembargadores, Juízes de Direito e servidores do Quadro de Pessoal do Poder Judiciário do Estado de Minas Gerais;\".\nArt. 12 - O inciso XVIII do caput do art. 10 da Lei Complementar nº 59, de 2001, passa a vigorar com a seguinte redação, e fica acrescentado ao caput do mesmo artigo o inciso XIX a seguir:\n\"Art. 10 - (...)\nXVIII - em Andradas, Araçuaí, Arcos, Baependi, Boa Esperança, Bom Despacho, Brasília de Minas, Brumadinho, Caeté, Cambuí, Cássia, Caxambu, Congonhas, Conselheiro Pena, Esmeraldas, Guanhães, Inhapim, Itabirito, Itambacuri, Itapecerica, Iturama, João Pinheiro, Lagoa da Prata, Lagoa Santa, Machado, Manga, Manhumirim, Mariana, Matozinhos, Monte Carmelo, Muzambinho, Ouro Branco, Ouro Fino, Paraisópolis, Pedra Azul, Pitangui, Piumhi, Porteirinha, Sabará, Sacramento, Salinas, Santa Bárbara, São Francisco, São Gonçalo do Sapucaí, São João da Ponte, São João Nepomuceno, Três Pontas e Várzea da Palma, dois Juízes de Direito;\nXIX - em Mateus Leme, três Juízes de Direito.\".\nArt. 13 - Em decorrência da alteração efetuada no art. 12, o subitem 46 do item I.2.II do Anexo I da Lei Complementar nº 59, de 2001, correspondente a Mateus Leme, passa a vigorar na forma do Anexo I desta lei.\nArt. 14 - O Município de Alvarenga fica transferido da Comarca de Conselheiro Pena para a Comarca de Tarumirim.\nParágrafo único - Em decorrência do disposto no caput, os itens 85 e 299 do Anexo II da Lei Complementar nº 59, de 2001, passam a vigorar na forma do Anexo II desta lei.\nArt. 15 - O Município de São José do Mantimento fica transferido da Comarca de Lajinha para a Comarca de Ipanema.\nParágrafo único - Em decorrência do disposto no caput, os itens 127 e 164 do Anexo II da Lei Complementar nº 59, de 2001, passam a vigorar na forma do Anexo II desta lei.\nArt. 16 - O Município de São Geraldo da Piedade fica transferido da Comarca de Virginópolis para a Comarca de Governador Valadares.\nParágrafo único - Em decorrência do disposto no caput, os itens 114 e 320 do Anexo II da Lei Complementar nº 59, de 2001, passam a vigorar na forma do Anexo II desta lei.\nArt. 17 - O Município de Matias Cardoso fica transferido da Comarca de Manga para a Comarca de Jaíba.\nParágrafo único - Em decorrência do disposto no caput, os itens 151 e 172 do Anexo II da Lei Complementar nº 59, de 2001, passam a vigorar na forma do Anexo II desta lei.\nArt. 18 - Ficam revogados os seguintes dispositivos da Lei Complementar nº 59, de 2001:\nI - o § 1º do art. 65;\nII - o art. 240;\nIII - o art. 241;\nIV - o art. 243;\nV - o art. 250;\nVI - o art. 253;\nVII - o art. 254;\nVIII - o art. 255;\nIX - o art. 261.\nArt. 19 - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 8 de novembro de 2019; 231º da Inconfidência Mineira e 198º da Independência do Brasil.\nROMEU ZEMA NETO\nANEXO I\n(a que se refere o art. 13 da Lei Complementar nº 149, de 8 de novembro de 2019)\n\"ANEXO I\nJustiça Comum: cargos previstos e classificação das comarcas\n(...)\nI.2.II - Comarcas de segunda entrância\n45 - (...)\n(...)\n46 - Mateus Leme\n3\n47 - (...)\n(...)\"\nANEXO II\n(a que se referem os arts. 14 a 17 da Lei Complementar nº 149, de 8 de novembro de 2019)\n\"ANEXO II\n(a que se refere o § 2º do art. 3º da Lei Complementar nº 59, de 2001)\nRelação das comarcas com os municípios que as integram\n(...)\n(...)\n85 - Conselheiro Pena\nConselheiro Pena\nCuparaque\nGoiabeira\nTumiritinga\n(...)\n(...)\n114 - Governador Valadares\nGovernador Valadares\nAlpercata\nFrei Inocêncio\nMarilac\nMathias Lobato\nPeriquito\nSão Geraldo da Piedade\n(...)\n(...)\n127 - Ipanema\nIpanema\nConceição de Ipanema\nPocrane\nSão José do Mantimento\nTaparuba\n(...)\n(...)\n151 - Jaíba\nJaíba\nMatias Cardoso\n(...)\n(...)\n164 - Lajinha\nLajinha\nChalé\n(...)\n(...)\n172 - Manga\nManga\nMiravânia\nSão João das Missões\n(...)\n(...)\n299 - Tarumirim\nTarumirim\nAlvarenga\nEngenheiro Caldas\nFernandes Tourinho\nSobrália\n(...)\n(...)\n320 - Virginópolis\nVirginópolis\nDivinolândia de Minas\nGonzaga\nSanta Efigênia de Minas\nSardoá\"\n"
+      }
+     },
+     "note": "As enacted, from the ALMG original texto field. In-force basis: publication in Minas Gerais Diário do Executivo on 2019-11-09; the act expressly enters into force on publication.",
+     "in_force_basis": "ALMG official publication record: Minas Gerais Diário do Executivo, 2019-11-09; LC 149/2019, article 19, expressly enters into force on publication."
+    },
+    {
+     "from": "2020-09-23",
+     "source_url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/LCP/149/2019?formato=json",
+     "sha256": "25900d6b6d17206afae1dd9bce8a99be61cc1b7ced86f383b13d013c41e1b3ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Altera a Lei Complementar nº 59, de 18 de janeiro de 2001, que contém a organização e a divisão judiciárias do Estado de Minas Gerais, para unificar os Quadros de Pessoal das Justiças de Primeira e Segunda Instâncias, e dá outras providências.\nO GOVERNADOR DO ESTADO DE MINAS GERAIS,\nO Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica acrescentado ao Capítulo IV do Título II do Livro V da Lei Complementar nº 59, de 18 de janeiro de 2001, o seguinte art. 249-A:\n\"Art. 249-A - Aplicam-se aos servidores do Tribunal de Justiça Militar, no que couber, os dispositivos desta lei relativos a direitos e deveres dos servidores.\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica acrescentado ao Capítulo I do Título III do Livro V da Lei Complementar nº 59, de 2001, o seguinte art. 249-B:\n\"Art. 249-B - A organização dos órgãos auxiliares dos Juízos será fixada em regulamento expedido pelo Tribunal de Justiça.\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O Título IV do Livro V da Lei Complementar nº 59, de 2001, passa a denominar-se: \"Dos Servidores do Poder Judiciário do Estado de Minas Gerais\".\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A Seção I do Capítulo I do Título IV do Livro V da Lei Complementar nº 59, de 2001, passa a denominar-se: \"Do Provimento dos Cargos de Servidores do Poder Judiciário do Estado de Minas Gerais\".\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Ficam acrescentados à Seção I do Capítulo I do Título IV do Livro V da Lei Complementar nº 59, de 2001, os seguintes arts. 257-A e 257-B:\n\"Art. 257-A - Os cargos do Quadro de Pessoal dos Servidores do Poder Judiciário do Estado de Minas Gerais destinam-se ao exercício das funções desempenhadas nos órgãos auxiliares do Tribunal de Justiça e nos órgãos auxiliares dos Juízos.\n"
+      },
+      "art-0257-b": {
+       "label": "Art. 257-B",
+       "kind": "article",
+       "text": "Art. 257-B - O Quadro de Pessoal de que trata o art. 257-A é composto por cargos de provimento efetivo, cargos de provimento em comissão e funções de confiança, previstos em lei de iniciativa do Tribunal de Justiça.\n§ 1º - A nomeação para os cargos integrantes do Quadro de Pessoal a que se refere o caput deste artigo será feita pelo Presidente do Tribunal de Justiça, de acordo com as condições e a forma de provimento estabelecidas em lei.\n§ 2º - O ingresso na classe inicial das carreiras dos cargos de provimento efetivo a que se refere o caput deste artigo far-se-á por meio de nomeação e posse, após aprovação em concurso público, perante comissão examinadora nomeada e composta nos termos estabelecidos no Regimento Interno do Tribunal de Justiça.\n§ 3º - Na realização do concurso público a que se refere o § 2º deste artigo, serão observados os princípios da centralização, para a abertura do concurso e a elaboração das provas, e da regionalização, para a aplicação das provas.\n§ 4º - A lotação e as atribuições dos cargos previstos no caput deste artigo serão estabelecidas em regulamento expedido pelo Tribunal de Justiça.\".\nArt. 6º - A Seção II do Capítulo I do Título IV do Livro V da Lei Complementar nº 59, de 2001, passa a denominar-se: \"Da Movimentação dos Servidores do Quadro de Pessoal do Poder Judiciário do Estado de Minas Gerais\".\nArt. 7º - Os arts. 260, 264 e 270 da Lei Complementar nº 59, de 2001, passam a vigorar com a seguinte redação:\n\"Art. 260 - Poderá ocorrer movimentação de servidores do Quadro de Cargos de Provimento Efetivo do Poder Judiciário do Estado de Minas Gerais, mediante requerimento dirigido ao Presidente do Tribunal de Justiça, observadas a conveniência administrativa e as normas estabelecidas em regulamento expedido pelo órgão competente do Tribunal de Justiça.\n§ 1º - O requerimento a que se refere o caput deverá conter manifestação dos superiores de maior grau hierárquico das áreas de lotação envolvidas.\n§ 2º - Será motivada a manifestação mencionada no § 1º contrária ao pedido de movimentação de que trata o caput.\n"
+      },
+      "art-0264": {
+       "label": "Art. 264",
+       "kind": "article",
+       "text": "Art. 264 - A licença para tratar de interesses particulares, requerida por servidor, somente poderá ser concedida após cumprido o estágio probatório e terá a duração máxima de dois anos, vedadas a prorrogação e a renovação dentro dos três anos seguintes ao seu término.\n"
+      },
+      "art-0270": {
+       "label": "Art. 270",
+       "kind": "article",
+       "text": "Art. 270 - A substituição de servidores do Quadro de Pessoal do Poder Judiciário do Estado de Minas Gerais será feita de acordo com critérios estabelecidos em ato normativo do órgão indicado no Regimento Interno do Tribunal de Justiça.\".\nArt. 8º - Os incisos I e IV do caput do art. 289 da Lei Complementar nº 59, de 2001, passam a vigorar com a seguinte redação:\n\"Art. 289 - (...)\nI - pelo Presidente do Tribunal, por proposição do Corregedor-Geral de Justiça ou do Diretor do Foro, quando se tratar de demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão ou destituição de função comissionada imposta aos servidores lotados nas Secretarias do Tribunal de Justiça e da Corregedoria-Geral de Justiça e nos órgãos auxiliares da Justiça de primeiro grau;\nIV - pelo Corregedor-Geral de Justiça, quando se tratar de advertência ou suspensão imposta aos servidores lotados nas Secretarias do Tribunal de Justiça e da Corregedoria-Geral de Justiça e nos órgãos auxiliares da Justiça de primeiro grau, sem prejuízo do disposto no inciso V;\".\nArt. 9º - O art. 291 da Lei Complementar nº 59, de 2001, passa a vigorar com a seguinte redação:\n\"Art. 291 - A autoridade, o superior hierárquico ou o interessado que tiver ciência de abuso, erro, ilícito, irregularidade ou omissão imputados a servidor lotado nas Secretarias do Tribunal de Justiça e da Corregedoria-Geral de Justiça e nos órgãos auxiliares da Justiça de primeiro grau comunicará o fato ao Corregedor-Geral de Justiça e, no caso de servidor lotado nos órgãos auxiliares da Justiça de primeiro grau, ao Diretor do Foro da respectiva comarca, remetendo os elementos colhidos para apuração mediante a instauração de sindicância ou processo administrativo disciplinar.\".\nArt. 10 - O caput do art. 292 da Lei Complementar nº 59, de 2001, passa a vigorar com a seguinte redação:\n\"Art. 292 - As denúncias sobre abuso, erro, ilícito, irregularidade ou omissão imputados a servidor lotado nas Secretarias do Tribunal de Justiça e da Corregedoria-Geral de Justiça e nos órgãos auxiliares da Justiça de primeiro grau serão objeto de apuração, desde que contenham a identificação do denunciante.\".\nArt. 11 - O inciso I do art. 309 da Lei Complementar nº 59, de 2001, passa a vigorar com a seguinte redação:\n\"Art. 309 - (...)\nI - ao Tribunal de Justiça, no caso de Desembargadores, Juízes de Direito e servidores do Quadro de Pessoal do Poder Judiciário do Estado de Minas Gerais;\".\nArt. 12 - O inciso XVIII do caput do art. 10 da Lei Complementar nº 59, de 2001, passa a vigorar com a seguinte redação, e fica acrescentado ao caput do mesmo artigo o inciso XIX a seguir:\n\"Art. 10 - (...)\nXVIII - em Andradas, Araçuaí, Arcos, Baependi, Boa Esperança, Bom Despacho, Brasília de Minas, Brumadinho, Caeté, Cambuí, Cássia, Caxambu, Congonhas, Conselheiro Pena, Esmeraldas, Guanhães, Inhapim, Itabirito, Itambacuri, Itapecerica, Iturama, João Pinheiro, Lagoa da Prata, Lagoa Santa, Machado, Manga, Manhumirim, Mariana, Matozinhos, Monte Carmelo, Muzambinho, Ouro Branco, Ouro Fino, Paraisópolis, Pedra Azul, Pitangui, Piumhi, Porteirinha, Sabará, Sacramento, Salinas, Santa Bárbara, São Francisco, São Gonçalo do Sapucaí, São João da Ponte, São João Nepomuceno, Três Pontas e Várzea da Palma, dois Juízes de Direito;\nXIX - em Mateus Leme, três Juízes de Direito.\".\nArt. 13 - Em decorrência da alteração efetuada no art. 12, o subitem 46 do item I.2.II do Anexo I da Lei Complementar nº 59, de 2001, correspondente a Mateus Leme, passa a vigorar na forma do Anexo I desta lei.\nArt. 14 - O Município de Alvarenga fica transferido da Comarca de Conselheiro Pena para a Comarca de Tarumirim.\nParágrafo único - Em decorrência do disposto no caput, os itens 85 e 299 do Anexo II da Lei Complementar nº 59, de 2001, passam a vigorar na forma do Anexo II desta lei.\nArt. 15 - O Município de São José do Mantimento fica transferido da Comarca de Lajinha para a Comarca de Ipanema.\nParágrafo único - Em decorrência do disposto no caput, os itens 127 e 164 do Anexo II da Lei Complementar nº 59, de 2001, passam a vigorar na forma do Anexo II desta lei.\nArt. 16 - O Município de São Geraldo da Piedade fica transferido da Comarca de Virginópolis para a Comarca de Governador Valadares.\nParágrafo único - Em decorrência do disposto no caput, os itens 114 e 320 do Anexo II da Lei Complementar nº 59, de 2001, passam a vigorar na forma do Anexo II desta lei.\nArt. 17 - O Município de Matias Cardoso fica transferido da Comarca de Manga para a Comarca de Jaíba.\nParágrafo único - Em decorrência do disposto no caput, os itens 151 e 172 do Anexo II da Lei Complementar nº 59, de 2001, passam a vigorar na forma do Anexo II desta lei.\nArt. 18 - Ficam revogados os seguintes dispositivos da Lei Complementar nº 59, de 2001:\nI - o § 1º do art. 65;\nII - o art. 240;\nIII - o art. 241;\nIV - o art. 243;\nV - o art. 250;\nVI - o art. 253;\nVII - o art. 254;\nVIII - o art. 255;\nIX - o art. 261.\nArt. 19 - Esta lei complementar entra em vigor na data de sua publicação.\nBelo Horizonte, aos 8 de novembro de 2019; 231º da Inconfidência Mineira e 198º da Independência do Brasil.\nROMEU ZEMA NETO\nANEXO I\n\"ANEXO I\nJustiça Comum: cargos previstos e classificação das comarcas\nI.2.II - Comarcas de segunda entrância\n45 - (...)\n46 - Mateus Leme\n3\n47 - (...)\nANEXO II\n\"ANEXO II\nRelação das comarcas com os municípios que as integram\n85 - Conselheiro Pena\nConselheiro Pena\nCuparaque\nGoiabeira\nTumiritinga\n114 - Governador Valadares\nGovernador Valadares\nAlpercata\nFrei Inocêncio\nMarilac\nMathias Lobato\nPeriquito\nSão Geraldo da Piedade\n127 - Ipanema\nIpanema\nConceição de Ipanema\nPocrane\nSão José do Mantimento\nTaparuba\n151 - Jaíba\nJaíba\nMatias Cardoso\n164 - Lajinha\nLajinha\nChalé\n172 - Manga\nManga\nMiravânia\nSão João das Missões\n299 - Tarumirim\nTarumirim\nAlvarenga\nEngenheiro Caldas\nFernandes Tourinho\nSobrália\n320 - Virginópolis\nVirginópolis\nDivinolândia de Minas\nGonzaga\nSanta Efigênia de Minas\nSardoá\"\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALMG; Lei Complementar nº 149, de 2019 was altered on 1 date(s) the record cites, the latest 2020-09-23. From the \"textoConsolidado\" field of the ALMG record.",
+     "in_force_basis": "Historical ALMG consolidation date retained: 2020-09-23, the acórdão publication date explicitly cited for case 01664796-33.2019.8.13.0000. This restores the previously published snapshot; the injunction’s complete legal-effect chronology remains unverified."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "sources": [
+  {
+   "name": "ALMG official original text and publication record",
+   "url": "https://dadosabertos.almg.gov.br",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Assembleia Legislativa do Estado de Minas Gerais (ALMG), Legislação Mineira, dadosabertos.almg.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial is authoritative."
+  }
+ ],
+ "decisions": [
+  "History backfill: the official original texto field is added on the publication day specified by the act’s own commencement clause. Every previously recorded version is retained unchanged. Intermediate wordings are included only when independently established by the official source.",
+  "Pure punctuation paragraphs and textual annexes in original text are retained. No OCR or model-generated law text is used.",
+  "Structured in_force_basis fields supply correction trailers for original/intermediate backfills and endpoint restorations. Existing words and dates are retained; judicial chronology and the inherited LC 180/2025 endpoint-date question remain held."
+ ],
+ "ai_use": [
+  "GPT-6 wrote parsing and validation code and selected official records; all legal words and dates come from ALMG."
+ ]
+}
