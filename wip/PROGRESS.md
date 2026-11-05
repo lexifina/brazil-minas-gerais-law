@@ -16,3 +16,14 @@ Next: Leis (30,170 in the sitemap; most minor), EMC; history from the consolidat
   LEI parts 30-lei-NNN, the detached loop.
 - Re-check reachability (one request per host):
   `cd ~/Documents/lexifina/scripts/gitlaw_common && GITLAW_SESSION=gitlaw-scraper-dell python -X utf8 -c "import fetch_scheduler as fs; [print(u, fs.get(u, refresh=True, tries=1) is not None, fs.last_status()) for u in ['https://dadosabertos.almg.gov.br/robots.txt','https://www.almg.gov.br/robots.txt']]"`
+
+## 2026-11-05 20:05 UTC: assembly-runner (gitlaw-scraper-hp-omen, lexifina-75 runner wave; Alan 11-05)
+- Owned by scripts/world-law/assembly-runner (claim, REASSIGNED, gpt-workers/hold-repos). One unattended runner for MG/SP/GO/PA,
+  one request in flight per host through gitlaw_common/fetch_scheduler; supervisor entry "brazil-assembly" (runners.json).
+- Collector: parse.py --only <series> writes the completed parts (new series only; published parts never rewritten) and the
+  runner marks each <part>.PUBLISH.pending; review.py (separate process) runs check_letters.py, a slug/law-key collision check,
+  a shadow build of the new parts + check.py + audit_push, then writes the hash-bound .PUBLISH. autopush publishes.
+- Series: MG lei/ldl/del/dec (30-lei, 32-ldl, 34-del, 40-dec; list = the 10-30 sitemap, kept fixed); SP dl/decreto (35-dl,
+  40-decreto; records added to .cache/index-more.jsonl); GO lei/ld/dec (30-lei, 32-ld, 40-decreto; .cache/<series>-index.json);
+  PA lei (30-lei; .cache/lei-index.json, a Lei is judged only once every later Lei is retrieved).
+- Status: scripts/world-law/assembly-runner/status.json, log runner.log; stop: create assembly-runner/STOP.
