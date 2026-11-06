@@ -27,3 +27,6 @@ Next: Leis (30,170 in the sitemap; most minor), EMC; history from the consolidat
   40-decreto; records added to .cache/index-more.jsonl); GO lei/ld/dec (30-lei, 32-ld, 40-decreto; .cache/<series>-index.json);
   PA lei (30-lei; .cache/lei-index.json, a Lei is judged only once every later Lei is retrieved).
 - Status: scripts/world-law/assembly-runner/status.json, log runner.log; stop: create assembly-runner/STOP.
+- 22:03 UTC: pilot end to end: 30-lei-604 (8 Leis of 2026) reviewed by review.py, .PUBLISH, appended by autopush
+  (main 615fc8031->2bf5af2f0, 8 commits, check 0 mismatches over 192 versions). ALMG answers slowly / times out at
+  times (host_get throttles it to 10 s); the runner retries and marks a URL .skip after 3 failures.
