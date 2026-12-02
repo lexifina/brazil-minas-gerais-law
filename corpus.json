@@ -1,0 +1,21 @@
+{
+ "corpus": "br/minas-gerais/acts",
+ "path": "brazil/minas-gerais/acts",
+ "acts": 1282,
+ "future_branch": "futuro",
+ "publisher": "Assembleia Legislativa do Estado de Minas Gerais (ALMG)",
+ "name": "Minas Gerais",
+ "code": "BR-MG",
+ "language": "pt",
+ "coverage": "1282 acts, 1296 dated versions from 1968-11-28 to 2026-09-02",
+ "history": "in-force",
+ "history_from": "1968-11-28",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Assembleia Legislativa do Estado de Minas Gerais (ALMG).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
