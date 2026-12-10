@@ -79,7 +79,7 @@ DECISIONS = [
     'Text after the last article (place, date, signatures) stays with the last article.',
     'Acts whose record lists a total revocation ("REVOGAÇÃO TOTAL") are left out.',
 ]
-AI = ["Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal "
+AI = ["An AI model wrote Lexifina's code and chose the sources. No model output is used as legal "
       "text or dates: every word comes from the ALMG records."]
 
 
